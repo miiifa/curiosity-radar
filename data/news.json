@@ -1,23 +1,52 @@
 {
-  "generated_at": "2026-11-29T03:09:55.714183Z",
+  "generated_at": "2026-11-29T18:49:12.445799Z",
   "mode": "live",
   "items": [
+    {
+      "id": "github-0a8884baa5f55aa660",
+      "category": "github",
+      "url": "https://github.com/stablyai/orca",
+      "title": "stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "published": "2026-11-29T18:48:08Z",
+      "source": "GitHub Search API",
+      "source_kind": "github_api",
+      "source_url": "https://github.com/stablyai/orca",
+      "stars": 144888,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
+      "star_delta": 1009,
+      "star_delta_since": "2026-11-29T03:09:55.714183Z",
+      "star_delta_per_day": 1546.888854,
+      "star_growth_percent_per_day": 1.075132,
+      "discovery_group": "rising",
+      "language": "TypeScript",
+      "license": "MIT",
+      "tags": [
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code"
+      ],
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "score": 99
+    },
     {
       "id": "github-05b853ba300b6a8978",
       "category": "github",
       "url": "https://github.com/louislam/uptime-kuma",
       "title": "louislam/uptime-kuma",
       "summary": "A fancy self-hosted monitoring tool",
-      "published": "2026-11-29T00:04:36Z",
+      "published": "2026-11-29T16:31:03Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/louislam/uptime-kuma",
-      "stars": 95013,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
-      "star_delta": 20,
-      "star_delta_since": "2026-11-28T18:22:08.554580Z",
-      "star_delta_per_day": 54.567572,
-      "star_growth_percent_per_day": 0.057444,
+      "stars": 95030,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
+      "star_delta": 17,
+      "star_delta_since": "2026-11-29T03:09:55.714183Z",
+      "star_delta_per_day": 26.062548,
+      "star_growth_percent_per_day": 0.027431,
       "discovery_group": "established",
       "language": "JavaScript",
       "license": "MIT",
@@ -32,35 +61,6 @@
       "score": 99
     },
     {
-      "id": "github-0a8884baa5f55aa660",
-      "category": "github",
-      "url": "https://github.com/stablyai/orca",
-      "title": "stablyai/orca",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "published": "2026-11-29T03:09:36Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/stablyai/orca",
-      "stars": 143879,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
-      "star_delta": 311,
-      "star_delta_since": "2026-11-28T18:22:08.554580Z",
-      "star_delta_per_day": 848.525739,
-      "star_growth_percent_per_day": 0.591027,
-      "discovery_group": "established",
-      "language": "TypeScript",
-      "license": "MIT",
-      "tags": [
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot",
-        "claude-code"
-      ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
-      "score": 99
-    },
-    {
       "id": "github-0ba0353aa1495903df",
       "category": "github",
       "url": "https://github.com/walkinglabs/learn-harness-engineering",
@@ -70,12 +70,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/walkinglabs/learn-harness-engineering",
-      "stars": 26261,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
-      "star_delta": 10,
-      "star_delta_since": "2026-11-28T18:22:08.554580Z",
-      "star_delta_per_day": 27.283786,
-      "star_growth_percent_per_day": 0.103934,
+      "stars": 26401,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
+      "star_delta": 140,
+      "star_delta_since": "2026-11-29T03:09:55.714183Z",
+      "star_delta_per_day": 214.632745,
+      "star_growth_percent_per_day": 0.817306,
       "discovery_group": "established",
       "language": "TypeScript",
       "license": "MIT",
@@ -99,12 +99,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/janhq/jan",
-      "stars": 46270,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
-      "star_delta": 10,
-      "star_delta_since": "2026-11-28T18:22:08.554580Z",
-      "star_delta_per_day": 27.283786,
-      "star_growth_percent_per_day": 0.058979,
+      "stars": 46282,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
+      "star_delta": 12,
+      "star_delta_since": "2026-11-29T03:09:55.714183Z",
+      "star_delta_per_day": 18.397092,
+      "star_growth_percent_per_day": 0.03976,
       "discovery_group": "established",
       "language": "Rust",
       "license": null,
@@ -124,16 +124,16 @@
       "url": "https://github.com/QwenLM/qwen-code",
       "title": "QwenLM/qwen-code",
       "summary": "An open-source AI coding agent that lives in your terminal.",
-      "published": "2026-11-29T03:02:36Z",
+      "published": "2026-11-29T18:10:31Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/QwenLM/qwen-code",
-      "stars": 31020,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
-      "star_delta": 15,
-      "star_delta_since": "2026-11-28T18:22:08.554580Z",
-      "star_delta_per_day": 40.925679,
-      "star_growth_percent_per_day": 0.131997,
+      "stars": 31034,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
+      "star_delta": 14,
+      "star_delta_since": "2026-11-29T03:09:55.714183Z",
+      "star_delta_per_day": 21.463274,
+      "star_growth_percent_per_day": 0.069192,
       "discovery_group": "established",
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -153,18 +153,18 @@
       "url": "https://github.com/usememos/memos",
       "title": "usememos/memos",
       "summary": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-      "published": "2026-11-28T15:13:18Z",
+      "published": "2026-11-29T15:59:49Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/usememos/memos",
-      "stars": 64766,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
-      "star_delta": 9,
-      "star_delta_since": "2026-11-28T18:22:08.554580Z",
-      "star_delta_per_day": 24.555407,
-      "star_growth_percent_per_day": 0.037919,
+      "stars": 64783,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
+      "star_delta": 17,
+      "star_delta_since": "2026-11-29T03:09:55.714183Z",
+      "star_delta_per_day": 26.062548,
+      "star_growth_percent_per_day": 0.040241,
       "discovery_group": "established",
-      "language": "Go",
+      "language": "TypeScript",
       "license": "MIT",
       "tags": [
         "docker",
@@ -182,16 +182,16 @@
       "url": "https://github.com/unslothai/unsloth",
       "title": "unslothai/unsloth",
       "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "published": "2026-11-29T03:09:11Z",
+      "published": "2026-11-29T18:45:35Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/unslothai/unsloth",
-      "stars": 80446,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
-      "star_delta": 21,
-      "star_delta_since": "2026-11-28T18:22:08.554580Z",
-      "star_delta_per_day": 57.29595,
-      "star_growth_percent_per_day": 0.071241,
+      "stars": 80493,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
+      "star_delta": 47,
+      "star_delta_since": "2026-11-29T03:09:55.714183Z",
+      "star_delta_per_day": 72.055279,
+      "star_growth_percent_per_day": 0.08957,
       "discovery_group": "established",
       "language": "Python",
       "license": "Apache-2.0",
@@ -211,16 +211,16 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "title": "HKUDS/Vibe-Trading",
       "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "published": "2026-11-28T11:49:34Z",
+      "published": "2026-11-29T16:35:15Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 39216,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
-      "star_delta": 52,
-      "star_delta_since": "2026-11-28T18:22:08.554580Z",
-      "star_delta_per_day": 141.875686,
-      "star_growth_percent_per_day": 0.36226,
+      "stars": 39305,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
+      "star_delta": 89,
+      "star_delta_since": "2026-11-29T03:09:55.714183Z",
+      "star_delta_per_day": 136.445102,
+      "star_growth_percent_per_day": 0.347932,
       "discovery_group": "established",
       "language": "Python",
       "license": "MIT",
@@ -244,12 +244,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/iOfficeAI/AionUi",
-      "stars": 34568,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
+      "stars": 34574,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
       "star_delta": 6,
-      "star_delta_since": "2026-11-28T18:22:08.554580Z",
-      "star_delta_per_day": 16.370271,
-      "star_growth_percent_per_day": 0.047365,
+      "star_delta_since": "2026-11-29T03:09:55.714183Z",
+      "star_delta_per_day": 9.198546,
+      "star_growth_percent_per_day": 0.02661,
       "discovery_group": "established",
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -261,7 +261,7 @@
         "chat"
       ],
       "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
-      "score": 99
+      "score": 98
     },
     {
       "id": "security-0b530a28d35627657d",
@@ -1371,26 +1371,10 @@
       "url": "https://github.com/stablyai/orca",
       "title": "中小事業者向けの作業自動化サポート — orca",
       "summary": "繰り返し作業の時間を減らせるか、まず一業種・一業務で検証。外部サービスの利用規約、個人情報、保守費用を確認。",
-      "published": "2026-11-29T03:09:36Z",
+      "published": "2026-11-29T18:48:08Z",
       "source": "着想元: stablyai/orca",
       "tags": [
         "自動化",
-        "収益性未検証",
-        "OSS活用"
-      ],
-      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
-      "score": 93
-    },
-    {
-      "id": "money-05b853ba300b6a8978",
-      "category": "money",
-      "url": "https://github.com/louislam/uptime-kuma",
-      "title": "ニッチ情報を届ける有料ダッシュボード — uptime-kuma",
-      "summary": "収集した情報を整理し、特定の職種に役立つレポートとして提供できるか調査。情報の再配布許諾に注意。",
-      "published": "2026-11-29T00:04:36Z",
-      "source": "着想元: louislam/uptime-kuma",
-      "tags": [
-        "情報サービス",
         "収益性未検証",
         "OSS活用"
       ],
@@ -1403,10 +1387,42 @@
       "url": "https://github.com/QwenLM/qwen-code",
       "title": "業務特化のAIミニツール — qwen-code",
       "summary": "特定の業種・作業に絞った小さなAIツールの受託開発・月額提供を検証。API従量課金と誤回答への対策が必要。",
-      "published": "2026-11-28T18:14:05Z",
+      "published": "2026-11-29T18:10:31Z",
       "source": "着想元: QwenLM/qwen-code",
       "tags": [
         "AIサービス",
+        "収益性未検証",
+        "OSS活用"
+      ],
+      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
+      "score": 93
+    },
+    {
+      "id": "money-05b853ba300b6a8978",
+      "category": "money",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "title": "ニッチ情報を届ける有料ダッシュボード — uptime-kuma",
+      "summary": "収集した情報を整理し、特定の職種に役立つレポートとして提供できるか調査。情報の再配布許諾に注意。",
+      "published": "2026-11-29T16:31:03Z",
+      "source": "着想元: louislam/uptime-kuma",
+      "tags": [
+        "情報サービス",
+        "収益性未検証",
+        "OSS活用"
+      ],
+      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
+      "score": 93
+    },
+    {
+      "id": "money-193ec516c01691a224",
+      "category": "money",
+      "url": "https://github.com/usememos/memos",
+      "title": "OSSの導入・カスタマイズ支援 — memos",
+      "summary": "導入の難しいOSSを特定の業種向けに整備し、初期設定や継続保守のニーズを確認。商用利用可能なライセンスか要確認。",
+      "published": "2026-11-29T15:59:49Z",
+      "source": "着想元: usememos/memos",
+      "tags": [
+        "受託開発",
         "収益性未検証",
         "OSS活用"
       ],
@@ -1423,22 +1439,6 @@
       "source": "着想元: unslothai/unsloth",
       "tags": [
         "AIサービス",
-        "収益性未検証",
-        "OSS活用"
-      ],
-      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
-      "score": 93
-    },
-    {
-      "id": "money-193ec516c01691a224",
-      "category": "money",
-      "url": "https://github.com/usememos/memos",
-      "title": "OSSの導入・カスタマイズ支援 — memos",
-      "summary": "導入の難しいOSSを特定の業種向けに整備し、初期設定や継続保守のニーズを確認。商用利用可能なライセンスか要確認。",
-      "published": "2026-11-26T14:23:35Z",
-      "source": "着想元: usememos/memos",
-      "tags": [
-        "受託開発",
         "収益性未検証",
         "OSS活用"
       ],
@@ -1524,6 +1524,57 @@
       ],
       "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
       "score": 93
+    },
+    {
+      "id": "social-5e3b6c9f20fc1150cd",
+      "category": "social",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "summary": "Hacker News: 491ポイント、242件のコメント。投稿先で内容を確認。",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-29T10:46:31Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 92
+    },
+    {
+      "id": "social-d170094a463a0b7043",
+      "category": "social",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "summary": "Hacker News: 445ポイント、131件のコメント。投稿先で内容を確認。",
+      "url": "https://www.attentionshoppers.net/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-29T02:24:23Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 92
+    },
+    {
+      "id": "social-e03d97fc25a0e7e71c",
+      "category": "social",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "summary": "Hacker News: 548ポイント、166件のコメント。投稿先で内容を確認。",
+      "url": "https://tinysfo.com/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-28T20:19:37Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 92
     },
     {
       "id": "social-ccbba792834f2d30dc",
@@ -3141,40 +3192,6 @@
       "score": 92
     },
     {
-      "id": "social-94aa6d9b525a12a4d5",
-      "category": "social",
-      "title": "Lovable apps expose passport details and more than 200K private messages",
-      "summary": "Hacker News: 945ポイント、360件のコメント。投稿先で内容を確認。",
-      "url": "https://www.crissyfield.de/research/lovable-en/",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-14T17:43:10Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 92
-    },
-    {
-      "id": "social-7e8a918c3908973f72",
-      "category": "social",
-      "title": "Tech companies are trying to shift the concept of privacy again",
-      "summary": "Hacker News: 468ポイント、175件のコメント。投稿先で内容を確認。",
-      "url": "https://www.eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-14T12:45:45Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 92
-    },
-    {
       "id": "social-1c749128592cff7356",
       "category": "social",
       "title": "Knuth: Moratorium on Error Reports",
@@ -3413,40 +3430,6 @@
       "score": 91
     },
     {
-      "id": "social-a21cc815013d30aa83",
-      "category": "social",
-      "title": "A family tree of software job titles",
-      "summary": "Hacker News: 391ポイント、192件のコメント。投稿先で内容を確認。",
-      "url": "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-14T17:45:19Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 91
-    },
-    {
-      "id": "social-94b61c00d4a22219fe",
-      "category": "social",
-      "title": "KDE: The documentary [video]",
-      "summary": "Hacker News: 385ポイント、84件のコメント。投稿先で内容を確認。",
-      "url": "https://tube.kockatoo.org/w/fFinNHfanLT7aBEb2B8y4c",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-14T13:43:28Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 91
-    },
-    {
       "id": "social-ff46556d3568b91149",
       "category": "social",
       "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
@@ -3600,66 +3583,32 @@
       "score": 90
     },
     {
-      "id": "social-6ae7344ea29f1bf506",
-      "category": "social",
-      "title": "Italy fines Meta $887M over Android users' data access",
-      "summary": "Hacker News: 335ポイント、223件のコメント。投稿先で内容を確認。",
-      "url": "https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-14T13:48:06Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 90
-    },
-    {
-      "id": "github-0d55c9b9c7200b937f",
+      "id": "github-15209dbc4583c650c1",
       "category": "github",
-      "url": "https://github.com/agentes-chat/agentes-chat",
-      "title": "agentes-chat/agentes-chat",
-      "summary": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and…",
-      "published": "2026-11-29T03:06:54Z",
+      "url": "https://github.com/Twigpine/openclaude",
+      "title": "Twigpine/openclaude",
+      "summary": "runs anywhere. uses anything",
+      "published": "2026-11-29T00:25:02Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
-      "source_url": "https://github.com/agentes-chat/agentes-chat",
-      "stars": 2102,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
+      "source_url": "https://github.com/Twigpine/openclaude",
+      "stars": 34589,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
       "star_delta": null,
       "star_delta_since": null,
       "star_delta_per_day": null,
       "star_growth_percent_per_day": null,
-      "discovery_group": "small",
+      "discovery_group": "established",
       "language": "TypeScript",
-      "license": "AGPL-3.0",
+      "license": null,
       "tags": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-automation",
-        "chat",
-        "claude"
+        "ai",
+        "ai-agent",
+        "ai-tools",
+        "cli",
+        "coding"
       ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
-      "score": 89
-    },
-    {
-      "id": "social-e03d97fc25a0e7e71c",
-      "category": "social",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "summary": "Hacker News: 328ポイント、109件のコメント。投稿先で内容を確認。",
-      "url": "https://tinysfo.com/",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-28T20:19:37Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。 ライセンス未確認。利用条件の確認が必要。",
       "score": 89
     },
     {
@@ -3876,23 +3825,6 @@
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
       "published": "2026-11-17T14:45:36Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 89
-    },
-    {
-      "id": "social-977955ebc50ed7b5b6",
-      "category": "social",
-      "title": "Monkey Island: all 13 versions side by side",
-      "summary": "Hacker News: 328ポイント、104件のコメント。投稿先で内容を確認。",
-      "url": "https://monkeyisland.pages.dev/",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-14T04:23:30Z",
       "tags": [
         "海外IT",
         "コミュニティ"
@@ -4530,21 +4462,21 @@
       "score": 87
     },
     {
-      "id": "social-9ed594075d0bf1a560",
+      "id": "social-cbc812af99fb7b67ad",
       "category": "social",
-      "title": "PyPI's redesigned project pages with clearer security signals are now live",
-      "summary": "Hacker News: 263ポイント、118件のコメント。投稿先で内容を確認。",
-      "url": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/",
+      "title": "Your family should have a shared two-factor authentication code",
+      "summary": "Hacker News: 228ポイント、73件のコメント。投稿先で内容を確認。",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
       "source": "Hacker News",
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-14T15:40:52Z",
+      "published": "2026-11-29T13:02:00Z",
       "tags": [
         "海外IT",
         "コミュニティ"
       ],
       "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 87
+      "score": 86
     },
     {
       "id": "money-0d55c9b9c7200b937f",
@@ -4560,6 +4492,23 @@
         "OSS活用"
       ],
       "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
+      "score": 86
+    },
+    {
+      "id": "social-8434007ea830c4c07c",
+      "category": "social",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "summary": "Hacker News: 230ポイント、105件のコメント。投稿先で内容を確認。",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-29T01:14:32Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
       "score": 86
     },
     {
@@ -5009,64 +4958,6 @@
       "score": 86
     },
     {
-      "id": "github-6565c07c4b7ba62d46",
-      "category": "github",
-      "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-      "title": "lijiaqi-AI-Product-Manager/dsh-agent-compare",
-      "summary": "让同一想法，长出更多实现方案！鲸挑细选 AgentCompare：在 DSH Desktop/Web 主对话中比较 2–4 版回答、文件与网页；中英双语，同步上下文，保留选择理由并审查采用。Compare 2–4 answers, files or live pages in DSH.",
-      "published": "2026-11-29T03:07:11Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-      "stars": 538,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
-      "star_delta": null,
-      "star_delta_since": null,
-      "star_delta_per_day": null,
-      "star_growth_percent_per_day": null,
-      "discovery_group": "small",
-      "language": "TypeScript",
-      "license": "MIT",
-      "tags": [
-        "ab-testing",
-        "code-comparison",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh"
-      ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
-      "score": 85
-    },
-    {
-      "id": "github-7bf8b049c5d09c6f35",
-      "category": "github",
-      "url": "https://github.com/islandmed/SculptForge",
-      "title": "islandmed/SculptForge",
-      "summary": "Free, open-source 3D sculpting for Windows, macOS, Linux and Android (early): dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD.",
-      "published": "2026-11-29T03:09:24Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/islandmed/SculptForge",
-      "stars": 805,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
-      "star_delta": null,
-      "star_delta_since": null,
-      "star_delta_per_day": null,
-      "star_growth_percent_per_day": null,
-      "discovery_group": "small",
-      "language": "C++",
-      "license": "GPL-3.0",
-      "tags": [
-        "3d",
-        "3d-sculpting",
-        "blender",
-        "blender-addon",
-        "cpp"
-      ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
-      "score": 85
-    },
-    {
       "id": "social-76cb8a6d545b0cd1fc",
       "category": "social",
       "title": "PocketBase has moved off GitHub",
@@ -5421,6 +5312,23 @@
       "score": 85
     },
     {
+      "id": "social-370eb9b882ae75edb4",
+      "category": "social",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "summary": "Hacker News: 191ポイント、56件のコメント。投稿先で内容を確認。",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-29T06:58:25Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 84
+    },
+    {
       "id": "social-c7a84157260f30edbc",
       "category": "social",
       "title": "False computer-checked proofs",
@@ -5498,6 +5406,23 @@
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
       "published": "2026-11-25T14:56:52Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 84
+    },
+    {
+      "id": "social-ff621d05c62cd3fa47",
+      "category": "social",
+      "title": "Optimizing Rustc's next trait solver",
+      "summary": "Hacker News: 199ポイント、31件のコメント。投稿先で内容を確認。",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-25T13:23:58Z",
       "tags": [
         "海外IT",
         "コミュニティ"
@@ -6100,57 +6025,6 @@
       "score": 83
     },
     {
-      "id": "social-34de9d80d81453d365",
-      "category": "social",
-      "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
-      "summary": "Hacker News: 175ポイント、9件のコメント。投稿先で内容を確認。",
-      "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-14T15:04:15Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 83
-    },
-    {
-      "id": "social-bea6f68aca51de60ac",
-      "category": "social",
-      "title": "Advancing science and engineering with Antigravity's /teamwork",
-      "summary": "Hacker News: 168ポイント、37件のコメント。投稿先で内容を確認。",
-      "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-14T13:20:43Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 83
-    },
-    {
-      "id": "social-bd2f75c9c0c3d17ff8",
-      "category": "social",
-      "title": "Project Zero will disclose vulnerabilities 90 days after reporting",
-      "summary": "Hacker News: 165ポイント、44件のコメント。投稿先で内容を確認。",
-      "url": "https://projectzero.google/2026/11/disclosure-policy.html",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-11-14T11:13:17Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 83
-    },
-    {
       "id": "money-7bf8b049c5d09c6f35",
       "category": "money",
       "url": "https://github.com/islandmed/SculptForge",
@@ -6260,6 +6134,23 @@
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
       "published": "2026-11-24T16:45:44Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 82
+    },
+    {
+      "id": "social-64d8b890dc05ca24c9",
+      "category": "social",
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "summary": "Hacker News: 148ポイント、94件のコメント。投稿先で内容を確認。",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-24T15:43:52Z",
       "tags": [
         "海外IT",
         "コミュニティ"
@@ -6523,6 +6414,57 @@
       "score": 82
     },
     {
+      "id": "social-fdc1d65e32e35fcae0",
+      "category": "social",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "summary": "Hacker News: 146ポイント、52件のコメント。投稿先で内容を確認。",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-29T12:51:39Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 81
+    },
+    {
+      "id": "social-8dcc9e9f44f4dd8874",
+      "category": "social",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "summary": "Hacker News: 140ポイント、69件のコメント。投稿先で内容を確認。",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-29T08:37:49Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 81
+    },
+    {
+      "id": "social-3a0ad4ef1f55542841",
+      "category": "social",
+      "title": "Disk Utility needs loving care and attention",
+      "summary": "Hacker News: 134ポイント、88件のコメント。投稿先で内容を確認。",
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-28T14:37:45Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 81
+    },
+    {
       "id": "money-5f5ac609ab7f7d9a75",
       "category": "money",
       "url": "https://github.com/zou172866/Antigravity-agy-dart",
@@ -6536,6 +6478,23 @@
         "OSS活用"
       ],
       "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
+      "score": 81
+    },
+    {
+      "id": "social-483bd90d112d612331",
+      "category": "social",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "summary": "Hacker News: 146ポイント、22件のコメント。投稿先で内容を確認。",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-27T10:47:20Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
       "score": 81
     },
     {
@@ -6590,6 +6549,23 @@
       "score": 80
     },
     {
+      "id": "social-a2b5c6d85ba519dd3e",
+      "category": "social",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "summary": "Hacker News: 111ポイント、27件のコメント。投稿先で内容を確認。",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-29T16:24:27Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 79
+    },
+    {
       "id": "money-b12b5027384e543213",
       "category": "money",
       "url": "https://github.com/MichaelKinsy/PiG",
@@ -6640,77 +6616,67 @@
       "score": 79
     },
     {
-      "title": "EspoCRMにおけるクロスサイトスクリプティングの脆弱性",
-      "summary": "EspoCRMには、クロスサイトスクリプティングの脆弱性が存在します。",
-      "url": "https://jvn.jp/jp/JVN36592422/",
-      "published": "2026-11-27T03:00:15Z",
-      "id": "security-e53517dd48d79bbf5f",
-      "category": "security",
-      "source": "JVN",
+      "id": "social-c5b330b070be663630",
+      "category": "social",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "summary": "Hacker News: 104ポイント、73件のコメント。投稿先で内容を確認。",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-28T18:57:47Z",
       "tags": [
-        "国内",
-        "脆弱性"
+        "海外IT",
+        "コミュニティ"
       ],
-      "reason": "注意喚起・修正情報を確認し、利用サービスへの影響を判断。",
-      "score": 76,
-      "source_url": "https://jvn.jp/rss/jvn.rdf",
-      "source_kind": "official_feed",
-      "security": {
-        "cves": [],
-        "user_impact": "not_assessed",
-        "exploitation_status": "not_assessed"
-      }
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 78
     },
     {
-      "title": "スマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」における入力リストによる制限が不十分なことに起因する複数の脆弱性",
-      "summary": "デジタル庁が提供するスマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」には、入力リストによる制限が不十分なことに起因する複数の脆弱性が存在します。",
-      "url": "https://jvn.jp/jp/JVN19729125/",
-      "published": "2026-11-27T03:00:00Z",
-      "id": "security-6568f0530137dcf20f",
-      "category": "security",
-      "source": "JVN",
+      "id": "social-7a18402e60a52703c9",
+      "category": "social",
+      "title": "An exhaustive review of design tool hover areas",
+      "summary": "Hacker News: 107ポイント、11件のコメント。投稿先で内容を確認。",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-11-28T14:49:00Z",
       "tags": [
-        "国内",
-        "脆弱性"
+        "海外IT",
+        "コミュニティ"
       ],
-      "reason": "注意喚起・修正情報を確認し、利用サービスへの影響を判断。",
-      "score": 76,
-      "source_url": "https://jvn.jp/rss/jvn.rdf",
-      "source_kind": "official_feed",
-      "security": {
-        "cves": [],
-        "user_impact": "not_assessed",
-        "exploitation_status": "not_assessed"
-      }
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 78
     },
     {
-      "id": "github-30cca4f959720c859d",
+      "id": "github-4d8f9d839e6bc2b13f",
       "category": "github",
-      "url": "https://github.com/h9-tec/arabic-ai-atlas",
-      "title": "h9-tec/arabic-ai-atlas",
-      "summary": "The Arabic AI ecosystem as a map, a list, and a skill your agent can install.",
-      "published": "2026-11-29T03:05:34Z",
+      "url": "https://github.com/shifulegend/claude-ready",
+      "title": "shifulegend/claude-ready",
+      "summary": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+      "published": "2026-11-29T18:47:55Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
-      "source_url": "https://github.com/h9-tec/arabic-ai-atlas",
-      "stars": 52,
-      "stars_observed_at": "2026-11-29T03:09:55.714183Z",
+      "source_url": "https://github.com/shifulegend/claude-ready",
+      "stars": 81,
+      "stars_observed_at": "2026-11-29T18:49:12.445799Z",
       "star_delta": null,
       "star_delta_since": null,
       "star_delta_per_day": null,
       "star_growth_percent_per_day": null,
       "discovery_group": "small",
-      "language": "Python",
+      "language": "Shell",
       "license": "MIT",
       "tags": [
-        "agent-skills",
-        "arabic",
-        "arabic-nlp",
-        "asr",
-        "awesome"
+        "ai-agent",
+        "ai-agents",
+        "ai-coding",
+        "ai-engineering",
+        "ai-governance"
       ],
       "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
-      "score": 57
+      "score": 72
     }
   ],
   "errors": [
@@ -6724,10 +6690,10 @@
       "name": "GitHub 新規・小規模",
       "url": "https://api.github.com/search/repositories?q=created%3A%3E2026-09-10+stars%3A30..9999+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=updated&order=desc&per_page=25",
       "status": "ok",
-      "count": 4,
+      "count": 1,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6738,8 +6704,8 @@
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6750,8 +6716,8 @@
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6762,8 +6728,8 @@
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6774,8 +6740,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6786,8 +6752,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6798,8 +6764,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6810,8 +6776,8 @@
       "status": "ok",
       "count": 7,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6822,8 +6788,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6834,8 +6800,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6846,8 +6812,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6858,9 +6824,9 @@
       "status": "failed",
       "count": 0,
       "error": "EmptyFeed",
-      "checked_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
       "last_success_at": null,
-      "consecutive_failures": 79,
+      "consecutive_failures": 80,
       "history_available": true
     },
     {
@@ -6870,8 +6836,8 @@
       "status": "ok",
       "count": 20,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6882,8 +6848,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6894,8 +6860,8 @@
       "status": "ok",
       "count": 7,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6906,8 +6872,8 @@
       "status": "ok",
       "count": 12,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6918,8 +6884,8 @@
       "status": "ok",
       "count": 38,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6930,8 +6896,8 @@
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-11-29T03:09:55.714183Z",
-      "last_success_at": "2026-11-29T03:09:55.714183Z",
+      "checked_at": "2026-11-29T18:49:12.445799Z",
+      "last_success_at": "2026-11-29T18:49:12.445799Z",
       "consecutive_failures": 0,
       "history_available": true
     }
