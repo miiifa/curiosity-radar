@@ -242,7 +242,7 @@ SOURCES = [
     ('social', '話題のニュース', google_news('SNS 話題 トレンド 日本 when:7d'), ['話題'], 20),
     ('hobby', 'ポケモン・ゲーム', google_news('ポケモンチャンピオンズ OR ポケモン対戦 OR ボードゲーム when:14d'), ['ゲーム','ボードゲーム'], 24),
     ('hobby', '趣味・ガジェット', google_news('ゲームマーケット OR ガジェット OR AWS 新機能 when:14d'), ['ガジェット','開発'], 17),
-    ('money', '個人開発・事業化', google_news('個人開発 マイクロSaaS 収益化 OR 副業 when:14d'), ['個人開発','事業'], 18),
+    ('money', '個人開発・事業化', google_news('個人開発 OR マイクロSaaS OR 副業アプリ OR 収益化 when:14d'), ['個人開発','事業'], 18),
     ('security', 'JVN', 'https://jvn.jp/rss/jvn.rdf', ['国内','脆弱性'], 38),
     ('security', 'JPCERT/CC', 'https://www.jpcert.or.jp/rss/jpcert.rdf', ['注意喚起','国内'], 36),
     ('security', 'IPA', 'https://www.ipa.go.jp/security/alert-rss.rdf', ['重要情報','国内'], 38),
