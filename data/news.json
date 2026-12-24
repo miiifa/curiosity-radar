@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:29:35.716203Z",
+  "generated_at": "2026-12-24T02:52:40.409382Z",
   "mode": "live",
   "items": [
     {
@@ -8,16 +8,16 @@
       "url": "https://github.com/stablyai/orca",
       "title": "stablyai/orca",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "published": "2026-12-23T17:29:30Z",
+      "published": "2026-12-24T02:52:28Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/stablyai/orca",
-      "stars": 207392,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 2117,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 3446.140713,
-      "star_growth_percent_per_day": 1.678792,
+      "stars": 208211,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 819,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 2094.48698,
+      "star_growth_percent_per_day": 1.009917,
       "discovery_group": "rising",
       "language": "TypeScript",
       "license": "MIT",
@@ -37,16 +37,16 @@
       "url": "https://github.com/louislam/uptime-kuma",
       "title": "louislam/uptime-kuma",
       "summary": "A fancy self-hosted monitoring tool",
-      "published": "2026-12-23T12:40:05Z",
+      "published": "2026-12-24T00:04:56Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/louislam/uptime-kuma",
-      "stars": 95863,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 11,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 17.906258,
-      "star_growth_percent_per_day": 0.018681,
+      "stars": 95879,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 16,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 40.917939,
+      "star_growth_percent_per_day": 0.042684,
       "discovery_group": "established",
       "language": "JavaScript",
       "license": "MIT",
@@ -70,12 +70,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 43001,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 512,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 833.45491,
-      "star_growth_percent_per_day": 1.961578,
+      "stars": 43173,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 172,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 439.86784,
+      "star_growth_percent_per_day": 1.022925,
       "discovery_group": "rising",
       "language": "Python",
       "license": "MIT",
@@ -90,32 +90,32 @@
       "score": 99
     },
     {
-      "id": "github-1970f2aab6a882fb2b",
+      "id": "github-15209dbc4583c650c1",
       "category": "github",
-      "url": "https://github.com/unslothai/unsloth",
-      "title": "unslothai/unsloth",
-      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "published": "2026-12-23T17:28:33Z",
+      "url": "https://github.com/Twigpine/openclaude",
+      "title": "Twigpine/openclaude",
+      "summary": "Open terminal for any LLM",
+      "published": "2026-12-24T02:05:21Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
-      "source_url": "https://github.com/unslothai/unsloth",
-      "stars": 85034,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 69,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 112.321072,
-      "star_growth_percent_per_day": 0.132197,
+      "source_url": "https://github.com/Twigpine/openclaude",
+      "stars": 34881,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 7,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 17.901598,
+      "star_growth_percent_per_day": 0.051332,
       "discovery_group": "established",
-      "language": "Python",
-      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "license": null,
       "tags": [
-        "agent",
         "ai",
-        "chatgpt",
-        "deepseek",
-        "fine-tuning"
+        "ai-agent",
+        "ai-tools",
+        "cli",
+        "coding"
       ],
-      "reason": "公開topicsから、自前運用や監視ツールへの応用を検討する候補（用途は未検証）。",
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。 ライセンス未確認。利用条件の確認が必要。",
       "score": 99
     },
     {
@@ -124,16 +124,16 @@
       "url": "https://github.com/walidboulanouar/freefall",
       "title": "walidboulanouar/freefall",
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "published": "2026-12-23T10:54:00Z",
+      "published": "2026-12-23T22:29:55Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 41376,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 1043,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 1697.838811,
-      "star_growth_percent_per_day": 4.209553,
+      "stars": 41755,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 379,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 969.24367,
+      "star_growth_percent_per_day": 2.342526,
       "discovery_group": "rising",
       "language": "Python",
       "license": "MIT",
@@ -148,6 +148,35 @@
       "score": 99
     },
     {
+      "id": "github-1970f2aab6a882fb2b",
+      "category": "github",
+      "url": "https://github.com/unslothai/unsloth",
+      "title": "unslothai/unsloth",
+      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "published": "2026-12-24T02:51:56Z",
+      "source": "GitHub Search API",
+      "source_kind": "github_api",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "stars": 85063,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 29,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 74.163764,
+      "star_growth_percent_per_day": 0.087217,
+      "discovery_group": "established",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "tags": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning"
+      ],
+      "reason": "公開topicsから、自前運用や監視ツールへの応用を検討する候補（用途は未検証）。",
+      "score": 99
+    },
+    {
       "id": "github-23746973c38c4e68bc",
       "category": "github",
       "url": "https://github.com/vercel-labs/agent-desktop",
@@ -157,12 +186,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/vercel-labs/agent-desktop",
-      "stars": 29481,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 36,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 58.602298,
-      "star_growth_percent_per_day": 0.199023,
+      "stars": 29495,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 14,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 35.803196,
+      "star_growth_percent_per_day": 0.121445,
       "discovery_group": "established",
       "language": "Rust",
       "license": "Apache-2.0",
@@ -186,12 +215,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/bojieli/ai-agent-book",
-      "stars": 62015,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 50,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 81.392081,
-      "star_growth_percent_per_day": 0.131352,
+      "stars": 62029,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 14,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 35.803196,
+      "star_growth_percent_per_day": 0.057733,
       "discovery_group": "established",
       "language": "Python",
       "license": "Apache-2.0",
@@ -215,12 +244,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/jackwener/OpenCLI",
-      "stars": 33744,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 13,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 21.161941,
-      "star_growth_percent_per_day": 0.062737,
+      "stars": 33756,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 12,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 30.688454,
+      "star_growth_percent_per_day": 0.090945,
       "discovery_group": "established",
       "language": "JavaScript",
       "license": "Apache-2.0",
@@ -240,16 +269,16 @@
       "url": "https://github.com/agentscope-ai/QwenPaw",
       "title": "agentscope-ai/QwenPaw",
       "summary": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
-      "published": "2026-12-23T10:34:26Z",
+      "published": "2026-12-24T02:50:16Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/agentscope-ai/QwenPaw",
-      "stars": 38693,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 20,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 32.556832,
-      "star_growth_percent_per_day": 0.084185,
+      "stars": 38698,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 5,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 12.786856,
+      "star_growth_percent_per_day": 0.033047,
       "discovery_group": "established",
       "language": "Python",
       "license": "Apache-2.0",
@@ -273,12 +302,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/hugohe3/ppt-master",
-      "stars": 86514,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 196,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 319.056958,
-      "star_growth_percent_per_day": 0.36963,
+      "stars": 86551,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 37,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 94.622733,
+      "star_growth_percent_per_day": 0.109373,
       "discovery_group": "established",
       "language": "Python",
       "license": "MIT",
@@ -291,6 +320,151 @@
       ],
       "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
       "score": 99
+    },
+    {
+      "id": "github-1922d9d520f9ceba15",
+      "category": "github",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "title": "QwenLM/qwen-code",
+      "summary": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "published": "2026-12-24T02:52:30Z",
+      "source": "GitHub Search API",
+      "source_kind": "github_api",
+      "source_url": "https://github.com/QwenLM/qwen-code",
+      "stars": 31547,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": 4,
+      "star_delta_since": "2026-12-23T17:29:35.716203Z",
+      "star_delta_per_day": 10.229485,
+      "star_growth_percent_per_day": 0.03243,
+      "discovery_group": "established",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "tags": [
+        "agentic",
+        "ai",
+        "ai-agent",
+        "ai-coding",
+        "cli"
+      ],
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "score": 98
+    },
+    {
+      "id": "security-025bbad29178c3f749",
+      "category": "security",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "title": "KEV登録: Quantum CatDV / CVE-2026-156442",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "source": "CISA KEV",
+      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "source_kind": "official_catalog",
+      "published": "2026-12-23T00:00:00Z",
+      "security": {
+        "cves": [
+          "CVE-2026-156442"
+        ],
+        "user_impact": "not_assessed",
+        "exploitation_status": "listed_in_kev",
+        "kev_added_date": "2026-12-23",
+        "vendor": "Quantum",
+        "product": "CatDV",
+        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
+      },
+      "tags": [
+        "KEV",
+        "悪用確認",
+        "CVE-2026-156442"
+      ],
+      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
+      "score": 95
+    },
+    {
+      "id": "security-14f24e2aa01b6ca88c",
+      "category": "security",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "title": "KEV登録: Quantum CatDV / CVE-2026-156441",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authe…",
+      "source": "CISA KEV",
+      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "source_kind": "official_catalog",
+      "published": "2026-12-23T00:00:00Z",
+      "security": {
+        "cves": [
+          "CVE-2026-156441"
+        ],
+        "user_impact": "not_assessed",
+        "exploitation_status": "listed_in_kev",
+        "kev_added_date": "2026-12-23",
+        "vendor": "Quantum",
+        "product": "CatDV",
+        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
+      },
+      "tags": [
+        "KEV",
+        "悪用確認",
+        "CVE-2026-156441"
+      ],
+      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
+      "score": 95
+    },
+    {
+      "id": "security-c42400269a65447abc",
+      "category": "security",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "title": "KEV登録: Six Apart Movable Type / CVE-2026-125615",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "source": "CISA KEV",
+      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "source_kind": "official_catalog",
+      "published": "2026-12-23T00:00:00Z",
+      "security": {
+        "cves": [
+          "CVE-2026-125615"
+        ],
+        "user_impact": "not_assessed",
+        "exploitation_status": "listed_in_kev",
+        "kev_added_date": "2026-12-23",
+        "vendor": "Six Apart",
+        "product": "Movable Type",
+        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
+      },
+      "tags": [
+        "KEV",
+        "悪用確認",
+        "CVE-2026-125615"
+      ],
+      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
+      "score": 95
+    },
+    {
+      "id": "security-eafd46639432bf7bec",
+      "category": "security",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "title": "KEV登録: Six Apart Movable Type / CVE-2026-144980",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "source": "CISA KEV",
+      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "source_kind": "official_catalog",
+      "published": "2026-12-23T00:00:00Z",
+      "security": {
+        "cves": [
+          "CVE-2026-144980"
+        ],
+        "user_impact": "not_assessed",
+        "exploitation_status": "listed_in_kev",
+        "kev_added_date": "2026-12-23",
+        "vendor": "Six Apart",
+        "product": "Movable Type",
+        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
+      },
+      "tags": [
+        "KEV",
+        "悪用確認",
+        "CVE-2026-144980"
+      ],
+      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
+      "score": 95
     },
     {
       "id": "security-365f3dd7267d97a07f",
@@ -1569,218 +1743,47 @@
       "score": 95
     },
     {
-      "id": "security-013a53e33888cd06ed",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "title": "KEV登録: Microsoft .NET Framework / CVE-2026-142748",
-      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an a…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-09T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-142748"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-09",
-        "vendor": "Microsoft",
-        "product": ".NET Framework",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-142748"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-059f20fdd6dda373fa",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-      "title": "KEV登録: F5 AI Guardrails and Red Team / CVE-2026-144435",
-      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level adminis…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-09T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-144435"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-09",
-        "vendor": "F5",
-        "product": "AI Guardrails and Red Team",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-144435"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-40905e2348cecec460",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-      "title": "KEV登録: Meta Platforms WhatsApp / CVE-2026-23871",
-      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to Whats…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-09T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-23871"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-09",
-        "vendor": "Meta Platforms",
-        "product": "WhatsApp",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-23871"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-6e884665e454b42c96",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-      "title": "KEV登録: Cisco Secure Email Gateway / CVE-2026-131530",
-      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attack…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-09T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-131530"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-09",
-        "vendor": "Cisco",
-        "product": "Secure Email Gateway",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-131530"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-785e332dece7e74cce",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-      "title": "KEV登録: F5 BIG-IP APM / CVE-2026-145717",
-      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthent…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-09T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-145717"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-09",
-        "vendor": "F5",
-        "product": "BIG-IP APM",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-145717"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-9767306966753af62c",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-      "title": "KEV登録: Linux Kernel / CVE-2026-52910",
-      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory c…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-09T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-52910"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-09",
-        "vendor": "Linux",
-        "product": "Kernel",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-52910"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "github-15209dbc4583c650c1",
-      "category": "github",
-      "url": "https://github.com/Twigpine/openclaude",
-      "title": "Twigpine/openclaude",
-      "summary": "Open terminal for any LLM",
-      "published": "2026-12-23T15:00:22Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/Twigpine/openclaude",
-      "stars": 34874,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": 2,
-      "star_delta_since": "2026-12-23T02:44:59.299640Z",
-      "star_delta_per_day": 3.255683,
-      "star_growth_percent_per_day": 0.009336,
-      "discovery_group": "established",
-      "language": "TypeScript",
-      "license": null,
-      "tags": [
-        "ai",
-        "ai-agent",
-        "ai-tools",
-        "cli",
-        "coding"
-      ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。 ライセンス未確認。利用条件の確認が必要。",
-      "score": 94
-    },
-    {
       "id": "money-0a8884baa5f55aa660",
       "category": "money",
       "url": "https://github.com/stablyai/orca",
       "title": "中小事業者向けの作業自動化サポート — orca",
       "summary": "繰り返し作業の時間を減らせるか、まず一業種・一業務で検証。外部サービスの利用規約、個人情報、保守費用を確認。",
-      "published": "2026-12-23T17:29:30Z",
+      "published": "2026-12-24T02:52:28Z",
       "source": "着想元: stablyai/orca",
       "tags": [
         "自動化",
+        "収益性未検証",
+        "OSS活用"
+      ],
+      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
+      "score": 93
+    },
+    {
+      "id": "money-15209dbc4583c650c1",
+      "category": "money",
+      "url": "https://github.com/Twigpine/openclaude",
+      "title": "業務特化のAIミニツール — openclaude",
+      "summary": "特定の業種・作業に絞った小さなAIツールの受託開発・月額提供を検証。API従量課金と誤回答への対策が必要。",
+      "published": "2026-12-24T02:05:21Z",
+      "source": "着想元: Twigpine/openclaude",
+      "tags": [
+        "AIサービス",
+        "収益性未検証",
+        "OSS活用"
+      ],
+      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
+      "score": 93
+    },
+    {
+      "id": "money-05b853ba300b6a8978",
+      "category": "money",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "title": "ニッチ情報を届ける有料ダッシュボード — uptime-kuma",
+      "summary": "収集した情報を整理し、特定の職種に役立つレポートとして提供できるか調査。情報の再配布許諾に注意。",
+      "published": "2026-12-24T00:04:56Z",
+      "source": "着想元: louislam/uptime-kuma",
+      "tags": [
+        "情報サービス",
         "収益性未検証",
         "OSS活用"
       ],
@@ -1820,22 +1823,6 @@
       "score": 93
     },
     {
-      "id": "money-05b853ba300b6a8978",
-      "category": "money",
-      "url": "https://github.com/louislam/uptime-kuma",
-      "title": "ニッチ情報を届ける有料ダッシュボード — uptime-kuma",
-      "summary": "収集した情報を整理し、特定の職種に役立つレポートとして提供できるか調査。情報の再配布許諾に注意。",
-      "published": "2026-12-23T12:40:05Z",
-      "source": "着想元: louislam/uptime-kuma",
-      "tags": [
-        "情報サービス",
-        "収益性未検証",
-        "OSS活用"
-      ],
-      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
-      "score": 93
-    },
-    {
       "id": "money-44160f617ac5c8cede",
       "category": "money",
       "url": "https://github.com/walidboulanouar/freefall",
@@ -1843,22 +1830,6 @@
       "summary": "特定の業種・作業に絞った小さなAIツールの受託開発・月額提供を検証。API従量課金と誤回答への対策が必要。",
       "published": "2026-12-23T01:18:26Z",
       "source": "着想元: walidboulanouar/freefall",
-      "tags": [
-        "AIサービス",
-        "収益性未検証",
-        "OSS活用"
-      ],
-      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
-      "score": 93
-    },
-    {
-      "id": "money-15209dbc4583c650c1",
-      "category": "money",
-      "url": "https://github.com/Twigpine/openclaude",
-      "title": "業務特化のAIミニツール — openclaude",
-      "summary": "特定の業種・作業に絞った小さなAIツールの受託開発・月額提供を検証。API従量課金と誤回答への対策が必要。",
-      "published": "2026-12-22T15:06:18Z",
-      "source": "着想元: Twigpine/openclaude",
       "tags": [
         "AIサービス",
         "収益性未検証",
@@ -1964,20 +1935,38 @@
       "score": 93
     },
     {
-      "id": "money-e58926fd0f2b743cbe",
-      "category": "money",
-      "url": "https://github.com/seeARMS/keystone",
-      "title": "業務特化のAIミニツール — keystone",
-      "summary": "特定の業種・作業に絞った小さなAIツールの受託開発・月額提供を検証。API従量課金と誤回答への対策が必要。",
-      "published": "2026-12-08T21:56:40Z",
-      "source": "着想元: seeARMS/keystone",
+      "id": "social-177aeaf039abe794f0",
+      "category": "social",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "summary": "Hacker News: 461ポイント、182件のコメント。投稿先で内容を確認。",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-23T19:26:21Z",
       "tags": [
-        "AIサービス",
-        "収益性未検証",
-        "OSS活用"
+        "海外IT",
+        "コミュニティ"
       ],
-      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
-      "score": 93
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 92
+    },
+    {
+      "id": "social-0f2c02127f8758f33d",
+      "category": "social",
+      "title": "Shellvetica",
+      "summary": "Hacker News: 955ポイント、134件のコメント。投稿先で内容を確認。",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-23T17:13:48Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 92
     },
     {
       "id": "social-0d031580265256b359",
@@ -2006,6 +1995,23 @@
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
       "published": "2026-12-23T08:07:08Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 92
+    },
+    {
+      "id": "social-c2adbc2301fa766923",
+      "category": "social",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "summary": "Hacker News: 484ポイント、167件のコメント。投稿先で内容を確認。",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-23T06:27:34Z",
       "tags": [
         "海外IT",
         "コミュニティ"
@@ -2244,6 +2250,23 @@
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
       "published": "2026-12-22T02:10:43Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 92
+    },
+    {
+      "id": "social-d1ae67130d7ce6a19c",
+      "category": "social",
+      "title": "We are entering the software singularity",
+      "summary": "Hacker News: 447ポイント、653件のコメント。投稿先で内容を確認。",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-22T00:22:44Z",
       "tags": [
         "海外IT",
         "コミュニティ"
@@ -3850,23 +3873,6 @@
       "score": 91
     },
     {
-      "id": "social-c2adbc2301fa766923",
-      "category": "social",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "Hacker News: 365ポイント、120件のコメント。投稿先で内容を確認。",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-23T06:27:34Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 91
-    },
-    {
       "id": "social-3fc99634c5c67d06b0",
       "category": "social",
       "title": "Google Antigravity on Android and iOS",
@@ -4173,21 +4179,21 @@
       "score": 91
     },
     {
-      "id": "social-8be501fd8bca355b72",
+      "id": "social-ec8ad015e6b152f187",
       "category": "social",
-      "title": "Vega",
-      "summary": "Hacker News: 370ポイント、89件のコメント。投稿先で内容を確認。",
-      "url": "https://www.nianticspatial.com/blog/vega",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "Hacker News: 358ポイント、171件のコメント。投稿先で内容を確認。",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-08T19:19:10Z",
+      "published": "2026-12-23T17:46:50Z",
       "tags": [
         "海外IT",
         "コミュニティ"
       ],
       "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 91
+      "score": 90
     },
     {
       "id": "social-1b674748035c255fce",
@@ -4199,6 +4205,23 @@
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
       "published": "2026-12-23T13:19:20Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 90
+    },
+    {
+      "id": "social-6701adee8b71744610",
+      "category": "social",
+      "title": "Baldur's Gate II",
+      "summary": "Hacker News: 343ポイント、172件のコメント。投稿先で内容を確認。",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-23T07:10:24Z",
       "tags": [
         "海外IT",
         "コミュニティ"
@@ -4479,49 +4502,66 @@
       "score": 90
     },
     {
-      "id": "social-81e805207dcd7f2810",
+      "id": "github-5f7194fcaceeca8070",
+      "category": "github",
+      "url": "https://github.com/nexu-io/opengame",
+      "title": "nexu-io/opengame",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io,…",
+      "published": "2026-12-24T02:49:34Z",
+      "source": "GitHub Search API",
+      "source_kind": "github_api",
+      "source_url": "https://github.com/nexu-io/opengame",
+      "stars": 7549,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": null,
+      "star_delta_since": null,
+      "star_delta_per_day": null,
+      "star_growth_percent_per_day": null,
+      "discovery_group": "small",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex"
+      ],
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "score": 89
+    },
+    {
+      "id": "social-2e16d8eb82605f61c7",
       "category": "social",
-      "title": "After the Lead Detonation in Iowa",
-      "summary": "Hacker News: 332ポイント、214件のコメント。投稿先で内容を確認。",
-      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "summary": "Hacker News: 308ポイント、124件のコメント。投稿先で内容を確認。",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
       "source": "Hacker News",
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-08T20:58:32Z",
+      "published": "2026-12-23T16:29:20Z",
       "tags": [
         "海外IT",
         "コミュニティ"
       ],
       "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 90
+      "score": 89
     },
     {
-      "id": "github-1922d9d520f9ceba15",
-      "category": "github",
-      "url": "https://github.com/QwenLM/qwen-code",
-      "title": "QwenLM/qwen-code",
-      "summary": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "published": "2026-12-23T17:24:36Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/QwenLM/qwen-code",
-      "stars": 31543,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": null,
-      "star_delta_since": null,
-      "star_delta_per_day": null,
-      "star_growth_percent_per_day": null,
-      "discovery_group": "established",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
+      "id": "social-a56637d7990721539c",
+      "category": "social",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "summary": "Hacker News: 310ポイント、91件のコメント。投稿先で内容を確認。",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-23T13:43:24Z",
       "tags": [
-        "agentic",
-        "ai",
-        "ai-agent",
-        "ai-coding",
-        "cli"
+        "海外IT",
+        "コミュニティ"
       ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
       "score": 89
     },
     {
@@ -4738,23 +4778,6 @@
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
       "published": "2026-12-09T21:16:45Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 89
-    },
-    {
-      "id": "social-c065b1239f22ca6f34",
-      "category": "social",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "Hacker News: 305ポイント、116件のコメント。投稿先で内容を確認。",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-08T19:57:30Z",
       "tags": [
         "海外IT",
         "コミュニティ"
@@ -5120,15 +5143,44 @@
       "score": 88
     },
     {
-      "id": "social-6701adee8b71744610",
+      "id": "github-f171661d7227984eda",
+      "category": "github",
+      "url": "https://github.com/KettuAI/Kettu",
+      "title": "KettuAI/Kettu",
+      "summary": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+      "published": "2026-12-24T02:52:28Z",
+      "source": "GitHub Search API",
+      "source_kind": "github_api",
+      "source_url": "https://github.com/KettuAI/Kettu",
+      "stars": 1941,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
+      "star_delta": null,
+      "star_delta_since": null,
+      "star_delta_per_day": null,
+      "star_growth_percent_per_day": null,
+      "discovery_group": "small",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "tags": [
+        "agent-client-protocol",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "claude-code"
+      ],
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "score": 87
+    },
+    {
+      "id": "social-f284a3a6a56101eca4",
       "category": "social",
-      "title": "Baldur's Gate II",
-      "summary": "Hacker News: 252ポイント、114件のコメント。投稿先で内容を確認。",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "summary": "Hacker News: 249ポイント、149件のコメント。投稿先で内容を確認。",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "source": "Hacker News",
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-23T07:10:24Z",
+      "published": "2026-12-23T23:53:32Z",
       "tags": [
         "海外IT",
         "コミュニティ"
@@ -5322,6 +5374,22 @@
       ],
       "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
       "score": 87
+    },
+    {
+      "id": "money-5f7194fcaceeca8070",
+      "category": "money",
+      "url": "https://github.com/nexu-io/opengame",
+      "title": "業務特化のAIミニツール — opengame",
+      "summary": "特定の業種・作業に絞った小さなAIツールの受託開発・月額提供を検証。API従量課金と誤回答への対策が必要。",
+      "published": "2026-12-24T02:49:34Z",
+      "source": "着想元: nexu-io/opengame",
+      "tags": [
+        "AIサービス",
+        "収益性未検証",
+        "OSS活用"
+      ],
+      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
+      "score": 86
     },
     {
       "id": "social-76db316bfc8eb9d986",
@@ -5639,40 +5707,6 @@
       "score": 86
     },
     {
-      "id": "social-f95960ba7f34ef7f62",
-      "category": "social",
-      "title": "GameStop exits its entire Bitcoin position at below purchase price",
-      "summary": "Hacker News: 234ポイント、130件のコメント。投稿先で内容を確認。",
-      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-09T00:32:14Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 86
-    },
-    {
-      "id": "social-a56637d7990721539c",
-      "category": "social",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "summary": "Hacker News: 203ポイント、46件のコメント。投稿先で内容を確認。",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-23T13:43:24Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 85
-    },
-    {
       "id": "social-7548b5b02b954d415e",
       "category": "social",
       "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
@@ -5858,6 +5892,22 @@
       ],
       "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
       "score": 85
+    },
+    {
+      "id": "money-f171661d7227984eda",
+      "category": "money",
+      "url": "https://github.com/KettuAI/Kettu",
+      "title": "業務特化のAIミニツール — Kettu",
+      "summary": "特定の業種・作業に絞った小さなAIツールの受託開発・月額提供を検証。API従量課金と誤回答への対策が必要。",
+      "published": "2026-12-24T02:52:28Z",
+      "source": "着想元: KettuAI/Kettu",
+      "tags": [
+        "AIサービス",
+        "収益性未検証",
+        "OSS活用"
+      ],
+      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
+      "score": 84
     },
     {
       "id": "money-0e726c5dab3545c2a6",
@@ -6177,22 +6227,6 @@
         "コミュニティ"
       ],
       "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 83
-    },
-    {
-      "id": "money-f171661d7227984eda",
-      "category": "money",
-      "url": "https://github.com/KettuAI/Kettu",
-      "title": "業務特化のAIミニツール — Kettu",
-      "summary": "特定の業種・作業に絞った小さなAIツールの受託開発・月額提供を検証。API従量課金と誤回答への対策が必要。",
-      "published": "2026-12-22T03:25:53Z",
-      "source": "着想元: KettuAI/Kettu",
-      "tags": [
-        "AIサービス",
-        "収益性未検証",
-        "OSS活用"
-      ],
-      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
       "score": 83
     },
     {
@@ -6549,32 +6583,20 @@
       "score": 83
     },
     {
-      "id": "github-7bf8b049c5d09c6f35",
-      "category": "github",
-      "url": "https://github.com/islandmed/SculptForge",
-      "title": "islandmed/SculptForge",
-      "summary": "Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App…",
-      "published": "2026-12-23T17:28:09Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/islandmed/SculptForge",
-      "stars": 903,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": null,
-      "star_delta_since": null,
-      "star_delta_per_day": null,
-      "star_growth_percent_per_day": null,
-      "discovery_group": "small",
-      "language": "C++",
-      "license": "GPL-3.0",
+      "id": "social-a3169c4dd54effaa6a",
+      "category": "social",
+      "title": "Paged Out Issue #10 [pdf]",
+      "summary": "Hacker News: 150ポイント、11件のコメント。投稿先で内容を確認。",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-23T20:57:30Z",
       "tags": [
-        "3d",
-        "3d-sculpting",
-        "blender",
-        "blender-addon",
-        "cpp"
+        "海外IT",
+        "コミュニティ"
       ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
       "score": 82
     },
     {
@@ -6781,120 +6803,62 @@
       "score": 82
     },
     {
-      "id": "github-e76fa817c2806f1f57",
+      "id": "github-e8035e22edf96ddff1",
       "category": "github",
-      "url": "https://github.com/ClickHouse/loom",
-      "title": "ClickHouse/loom",
-      "summary": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
-      "published": "2026-12-23T17:29:17Z",
+      "url": "https://github.com/skulitom/Nestbolt",
+      "title": "skulitom/Nestbolt",
+      "summary": "Free, open-source 2D nesting for fixed sheets: laser, CNC, plasma, waterjet and fabric. SVG/DXF in and out, part-in-part, several sheets. Runs in your browser (nothing uploaded), on the command line and as an MCP server. Built on…",
+      "published": "2026-12-24T02:51:07Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
-      "source_url": "https://github.com/ClickHouse/loom",
-      "stars": 394,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
+      "source_url": "https://github.com/skulitom/Nestbolt",
+      "stars": 44,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
       "star_delta": null,
       "star_delta_since": null,
       "star_delta_per_day": null,
       "star_growth_percent_per_day": null,
       "discovery_group": "small",
       "language": "Python",
-      "license": "Apache-2.0",
-      "tags": [
-        "agent-memory",
-        "agentic-memory",
-        "ai-memory",
-        "claude-code",
-        "claude-code-plugin"
-      ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
-      "score": 75
-    },
-    {
-      "id": "github-54e73d511dd5637f3b",
-      "category": "github",
-      "url": "https://github.com/zernio-dev/madison",
-      "title": "zernio-dev/madison",
-      "summary": "Madison is an open source AI agent for your Google and Meta ads",
-      "published": "2026-12-23T17:25:28Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/zernio-dev/madison",
-      "stars": 42,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": null,
-      "star_delta_since": null,
-      "star_delta_per_day": null,
-      "star_growth_percent_per_day": null,
-      "discovery_group": "small",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "tags": [
-        "ai-agent",
-        "claude",
-        "google-ads",
-        "marketing-automation",
-        "mcp"
-      ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
-      "score": 65
-    },
-    {
-      "id": "github-15495251f400309929",
-      "category": "github",
-      "url": "https://github.com/canardu1/atlas-ice",
-      "title": "canardu1/atlas-ice",
-      "summary": "Bot traps for Ubuntu and Plesk servers: SSH tarpit, LLM fake shell, 20+ decoys and CrowdSec bans, with a live cyberpunk dashboard, a lab to study new attacks and a monitor of the server's real security. One-command install, self-…",
-      "published": "2026-12-23T17:27:45Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/canardu1/atlas-ice",
-      "stars": 44,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
-      "star_delta": null,
-      "star_delta_since": null,
-      "star_delta_per_day": null,
-      "star_growth_percent_per_day": null,
-      "discovery_group": "small",
-      "language": "Go",
       "license": "MIT",
       "tags": [
-        "beelzebub",
-        "blue-team",
-        "crowdsec",
-        "cybersecurity",
-        "deception"
+        "2d-nesting",
+        "bin-packing",
+        "cnc",
+        "cutting-optimization",
+        "dxf"
       ],
-      "reason": "公開topicsから、自前運用や監視ツールへの応用を検討する候補（用途は未検証）。",
-      "score": 64
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "score": 55
     },
     {
-      "id": "github-fb4a3b16e3323b6453",
+      "id": "github-1bb17690e6b4aa2698",
       "category": "github",
-      "url": "https://github.com/002love/bside",
-      "title": "002love/bside",
-      "summary": "See what your friends play on Spotify, listen along in sync, and put live now-playing cards in your GitHub README. Self-hosted, one Rust binary, no sp_dc cookies.",
-      "published": "2026-12-23T17:28:09Z",
+      "url": "https://github.com/denzilrdz/esp32-s3-adblock",
+      "title": "denzilrdz/esp32-s3-adblock",
+      "summary": "Pi-hole-style DNS ad blocker for the ESP32-S3 (N16R8). Blocks ads and trackers for your whole network, sends other lookups over encrypted DNS-over-TLS (Cloudflare/Quad9), caches answers in PSRAM and updates its blocklist daily. D…",
+      "published": "2026-12-24T02:48:44Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
-      "source_url": "https://github.com/002love/bside",
-      "stars": 40,
-      "stars_observed_at": "2026-12-23T17:29:35.716203Z",
+      "source_url": "https://github.com/denzilrdz/esp32-s3-adblock",
+      "stars": 32,
+      "stars_observed_at": "2026-12-24T02:52:40.409382Z",
       "star_delta": null,
       "star_delta_since": null,
       "star_delta_per_day": null,
       "star_growth_percent_per_day": null,
       "discovery_group": "small",
-      "language": "Rust",
+      "language": "C++",
       "license": "MIT",
       "tags": [
-        "docker",
-        "librespot",
-        "local-first",
-        "rust",
-        "self-hosted"
+        "ad-blocker",
+        "adblock",
+        "arduino",
+        "dns",
+        "dns-over-https"
       ],
       "reason": "公開topicsから、自前運用や監視ツールへの応用を検討する候補（用途は未検証）。",
-      "score": 57
+      "score": 53
     }
   ],
   "errors": [],
@@ -6904,48 +6868,48 @@
     {
       "id": "github-new",
       "name": "GitHub 新規・小規模",
-      "url": "https://api.github.com/search/repositories?q=created%3A%3E2026-10-04+stars%3A30..9999+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=updated&order=desc&per_page=25",
+      "url": "https://api.github.com/search/repositories?q=created%3A%3E2026-10-05+stars%3A30..9999+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=updated&order=desc&per_page=25",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
     {
       "id": "github-ai-agent",
       "name": "GitHub AIエージェント",
-      "url": "https://api.github.com/search/repositories?q=topic%3Aai-agent+pushed%3A%3E2026-11-28+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
+      "url": "https://api.github.com/search/repositories?q=topic%3Aai-agent+pushed%3A%3E2026-11-29+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
     {
       "id": "github-automation",
       "name": "GitHub 自動化",
-      "url": "https://api.github.com/search/repositories?q=topic%3Aautomation+pushed%3A%3E2026-11-28+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
+      "url": "https://api.github.com/search/repositories?q=topic%3Aautomation+pushed%3A%3E2026-11-29+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
     {
       "id": "github-self-hosted",
       "name": "GitHub セルフホスト",
-      "url": "https://api.github.com/search/repositories?q=topic%3Aself-hosted+pushed%3A%3E2026-11-28+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
+      "url": "https://api.github.com/search/repositories?q=topic%3Aself-hosted+pushed%3A%3E2026-11-29+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6956,8 +6920,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6968,8 +6932,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6980,8 +6944,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6992,8 +6956,8 @@
       "status": "ok",
       "count": 9,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7002,10 +6966,10 @@
       "name": "話題のニュース",
       "url": "https://news.google.com/rss/search?q=SNS+%E8%A9%B1%E9%A1%8C+%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89+%E6%97%A5%E6%9C%AC+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "count": 22,
+      "count": 21,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7016,8 +6980,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7028,8 +6992,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7040,8 +7004,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7052,8 +7016,8 @@
       "status": "ok",
       "count": 20,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7064,8 +7028,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7076,8 +7040,8 @@
       "status": "ok",
       "count": 8,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7088,8 +7052,8 @@
       "status": "ok",
       "count": 12,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7100,8 +7064,8 @@
       "status": "ok",
       "count": 38,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7112,8 +7076,8 @@
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-23T17:29:35.716203Z",
-      "last_success_at": "2026-12-23T17:29:35.716203Z",
+      "checked_at": "2026-12-24T02:52:40.409382Z",
+      "last_success_at": "2026-12-24T02:52:40.409382Z",
       "consecutive_failures": 0,
       "history_available": true
     }
