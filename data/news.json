@@ -1,65 +1,7 @@
 {
-  "generated_at": "2026-12-30T17:53:49.254842Z",
+  "generated_at": "2026-12-31T02:56:13.615239Z",
   "mode": "live",
   "items": [
-    {
-      "id": "github-0a8884baa5f55aa660",
-      "category": "github",
-      "url": "https://github.com/stablyai/orca",
-      "title": "stablyai/orca",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "published": "2026-12-30T17:53:47Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/stablyai/orca",
-      "stars": 225515,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": 2114,
-      "star_delta_since": "2026-12-30T02:55:00.537328Z",
-      "star_delta_per_day": 3386.870825,
-      "star_growth_percent_per_day": 1.51605,
-      "discovery_group": "rising",
-      "language": "TypeScript",
-      "license": "MIT",
-      "tags": [
-        "ade",
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot"
-      ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
-      "score": 99
-    },
-    {
-      "id": "github-05b853ba300b6a8978",
-      "category": "github",
-      "url": "https://github.com/louislam/uptime-kuma",
-      "title": "louislam/uptime-kuma",
-      "summary": "A fancy self-hosted monitoring tool",
-      "published": "2026-12-30T16:11:38Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/louislam/uptime-kuma",
-      "stars": 96103,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": 28,
-      "star_delta_since": "2026-12-30T02:55:00.537328Z",
-      "star_delta_per_day": 44.859216,
-      "star_growth_percent_per_day": 0.046692,
-      "discovery_group": "established",
-      "language": "JavaScript",
-      "license": "MIT",
-      "tags": [
-        "docker",
-        "monitor",
-        "monitoring",
-        "responsive",
-        "self-hosted"
-      ],
-      "reason": "公開topicsから、自前運用や監視ツールへの応用を検討する候補（用途は未検証）。",
-      "score": 99
-    },
     {
       "id": "github-44160f617ac5c8cede",
       "category": "github",
@@ -70,12 +12,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 47562,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": 464,
-      "star_delta_since": "2026-12-30T02:55:00.537328Z",
-      "star_delta_per_day": 743.381298,
-      "star_growth_percent_per_day": 1.578371,
+      "stars": 47806,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": 244,
+      "star_delta_since": "2026-12-30T17:53:49.254842Z",
+      "star_delta_per_day": 647.780437,
+      "star_growth_percent_per_day": 1.361971,
       "discovery_group": "rising",
       "language": "Python",
       "license": "MIT",
@@ -90,6 +32,64 @@
       "score": 99
     },
     {
+      "id": "github-05b853ba300b6a8978",
+      "category": "github",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "title": "louislam/uptime-kuma",
+      "summary": "A fancy self-hosted monitoring tool",
+      "published": "2026-12-31T00:04:33Z",
+      "source": "GitHub Search API",
+      "source_kind": "github_api",
+      "source_url": "https://github.com/louislam/uptime-kuma",
+      "stars": 96114,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": 11,
+      "star_delta_since": "2026-12-30T17:53:49.254842Z",
+      "star_delta_per_day": 29.203216,
+      "star_growth_percent_per_day": 0.030387,
+      "discovery_group": "established",
+      "language": "JavaScript",
+      "license": "MIT",
+      "tags": [
+        "docker",
+        "monitor",
+        "monitoring",
+        "responsive",
+        "self-hosted"
+      ],
+      "reason": "公開topicsから、自前運用や監視ツールへの応用を検討する候補（用途は未検証）。",
+      "score": 99
+    },
+    {
+      "id": "github-0a8884baa5f55aa660",
+      "category": "github",
+      "url": "https://github.com/stablyai/orca",
+      "title": "stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "published": "2026-12-31T02:56:11Z",
+      "source": "GitHub Search API",
+      "source_kind": "github_api",
+      "source_url": "https://github.com/stablyai/orca",
+      "stars": 226294,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": 779,
+      "star_delta_since": "2026-12-30T17:53:49.254842Z",
+      "star_delta_per_day": 2068.11869,
+      "star_growth_percent_per_day": 0.917065,
+      "discovery_group": "established",
+      "language": "TypeScript",
+      "license": "MIT",
+      "tags": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot"
+      ],
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "score": 99
+    },
+    {
       "id": "github-14fe8b996dca9da914",
       "category": "github",
       "url": "https://github.com/janhq/jan",
@@ -99,12 +99,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/janhq/jan",
-      "stars": 46967,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": 13,
-      "star_delta_since": "2026-12-30T02:55:00.537328Z",
-      "star_delta_per_day": 20.827493,
-      "star_growth_percent_per_day": 0.044357,
+      "stars": 46972,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": 5,
+      "star_delta_since": "2026-12-30T17:53:49.254842Z",
+      "star_delta_per_day": 13.274189,
+      "star_growth_percent_per_day": 0.028263,
       "discovery_group": "established",
       "language": "Rust",
       "license": null,
@@ -124,16 +124,16 @@
       "url": "https://github.com/QwenLM/qwen-code",
       "title": "QwenLM/qwen-code",
       "summary": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "published": "2026-12-30T17:52:31Z",
+      "published": "2026-12-31T02:52:17Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/QwenLM/qwen-code",
-      "stars": 31707,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": 22,
-      "star_delta_since": "2026-12-30T02:55:00.537328Z",
-      "star_delta_per_day": 35.246527,
-      "star_growth_percent_per_day": 0.11124,
+      "stars": 31721,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": 14,
+      "star_delta_since": "2026-12-30T17:53:49.254842Z",
+      "star_delta_per_day": 37.16773,
+      "star_growth_percent_per_day": 0.117222,
       "discovery_group": "established",
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -153,16 +153,16 @@
       "url": "https://github.com/unslothai/unsloth",
       "title": "unslothai/unsloth",
       "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "published": "2026-12-30T17:53:22Z",
+      "published": "2026-12-31T02:55:09Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/unslothai/unsloth",
-      "stars": 85920,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": 149,
-      "star_delta_since": "2026-12-30T02:55:00.537328Z",
-      "star_delta_per_day": 238.715115,
-      "star_growth_percent_per_day": 0.278317,
+      "stars": 86040,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": 120,
+      "star_delta_since": "2026-12-30T17:53:49.254842Z",
+      "star_delta_per_day": 318.580543,
+      "star_growth_percent_per_day": 0.370787,
       "discovery_group": "established",
       "language": "Python",
       "license": "Apache-2.0",
@@ -182,16 +182,16 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "title": "HKUDS/Vibe-Trading",
       "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "published": "2026-12-30T07:08:52Z",
+      "published": "2026-12-30T19:30:54Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 44967,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": 91,
-      "star_delta_since": "2026-12-30T02:55:00.537328Z",
-      "star_delta_per_day": 145.792453,
-      "star_growth_percent_per_day": 0.324878,
+      "stars": 45012,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": 45,
+      "star_delta_since": "2026-12-30T17:53:49.254842Z",
+      "star_delta_per_day": 119.467704,
+      "star_growth_percent_per_day": 0.265679,
       "discovery_group": "established",
       "language": "Python",
       "license": "MIT",
@@ -215,12 +215,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/bojieli/ai-agent-book",
-      "stars": 62585,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": 59,
-      "star_delta_since": "2026-12-30T02:55:00.537328Z",
-      "star_delta_per_day": 94.524777,
-      "star_growth_percent_per_day": 0.151177,
+      "stars": 62602,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": 17,
+      "star_delta_since": "2026-12-30T17:53:49.254842Z",
+      "star_delta_per_day": 45.132244,
+      "star_growth_percent_per_day": 0.072114,
       "discovery_group": "established",
       "language": "Python",
       "license": "Apache-2.0",
@@ -240,16 +240,16 @@
       "url": "https://github.com/jackwener/OpenCLI",
       "title": "jackwener/OpenCLI",
       "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "published": "2026-12-29T12:05:59Z",
+      "published": "2026-12-30T21:25:51Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/jackwener/OpenCLI",
-      "stars": 33972,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": 21,
-      "star_delta_since": "2026-12-30T02:55:00.537328Z",
-      "star_delta_per_day": 33.644412,
-      "star_growth_percent_per_day": 0.099097,
+      "stars": 33980,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": 8,
+      "star_delta_since": "2026-12-30T17:53:49.254842Z",
+      "star_delta_per_day": 21.238703,
+      "star_growth_percent_per_day": 0.062518,
       "discovery_group": "established",
       "language": "JavaScript",
       "license": "Apache-2.0",
@@ -273,12 +273,12 @@
       "source": "GitHub Search API",
       "source_kind": "github_api",
       "source_url": "https://github.com/hugohe3/ppt-master",
-      "stars": 87796,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": 109,
-      "star_delta_since": "2026-12-30T02:55:00.537328Z",
-      "star_delta_per_day": 174.63052,
-      "star_growth_percent_per_day": 0.199152,
+      "stars": 87822,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": 26,
+      "star_delta_since": "2026-12-30T17:53:49.254842Z",
+      "star_delta_per_day": 69.025784,
+      "star_growth_percent_per_day": 0.078621,
       "discovery_group": "established",
       "language": "Python",
       "license": "MIT",
@@ -1279,93 +1279,6 @@
       "score": 95
     },
     {
-      "id": "security-0724e6a61f94299795",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-      "title": "KEV登録: Claris FileMaker Server / CVE-2026-86934",
-      "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-86934"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Claris",
-        "product": "FileMaker Server",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-86934"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-215b97ece2e55eaeb2",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-      "title": "KEV登録: Zyxel Multiple Firewalls / CVE-2022-0342",
-      "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit th…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2022-0342"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Zyxel",
-        "product": "Multiple Firewalls",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2022-0342"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-2d3de63c58582d1a83",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-      "title": "KEV登録: Adobe Experience Manager / CVE-2025-54249",
-      "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2025-54249"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Adobe",
-        "product": "Experience Manager",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2025-54249"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
       "id": "security-334a39d4d2d65732cc",
       "category": "security",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
@@ -1390,267 +1303,6 @@
         "KEV",
         "悪用確認",
         "CVE-2022-32793"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-3aaa37173ac05efb65",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-      "title": "KEV登録: ADOdb ADOdb / CVE-2025-46337",
-      "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2025-46337"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "ADOdb",
-        "product": "ADOdb",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2025-46337"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-5aa907bf76de27a0a1",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "title": "KEV登録: Veeam Service Provider Console / CVE-2026-58072",
-      "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-58072"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Veeam",
-        "product": "Service Provider Console",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-58072"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-6c15cad0f75b7fd5a2",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-      "title": "KEV登録: Vercel Next.js / CVE-2025-29927",
-      "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to pro…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2025-29927"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Vercel",
-        "product": "Next.js",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2025-29927"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-6e86541706454dec9f",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-      "title": "KEV登録: Veeam Service Provider Console / CVE-2026-58073",
-      "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-58073"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Veeam",
-        "product": "Service Provider Console",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-58073"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-7c6b3cddfcf2c37c5b",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-      "title": "KEV登録: Grafana Grafana / CVE-2025-4123",
-      "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript e…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2025-4123"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Grafana",
-        "product": "Grafana",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2025-4123"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-7ce186e7f8a4325641",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-      "title": "KEV登録: Microsoft Windows / CVE-2026-145705",
-      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-145705"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Microsoft",
-        "product": "Windows",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-145705"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-83140027f75ad8f03b",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-      "title": "KEV登録: Apache HTTP Server / CVE-2024-38474",
-      "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a U…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2024-38474"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Apache",
-        "product": "HTTP Server",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2024-38474"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-852beccec0517d6606",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "title": "KEV登録: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall… / CVE-2026-131524",
-      "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-131524"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Cisco",
-        "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall…",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-131524"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-99acc76670700b9aa3",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-      "title": "KEV登録: Liferay Portal and DXP / CVE-2025-4576",
-      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2025-4576"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Liferay",
-        "product": "Portal and DXP",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2025-4576"
       ],
       "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
       "score": 95
@@ -1685,35 +1337,6 @@
       "score": 95
     },
     {
-      "id": "security-b1dd39ba2498eb499f",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-      "title": "KEV登録: Liferay Portal and DXP / CVE-2024-25608",
-      "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2024-25608"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Liferay",
-        "product": "Portal and DXP",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2024-25608"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
       "id": "security-bf78f939a2057a9908",
       "category": "security",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
@@ -1738,151 +1361,6 @@
         "KEV",
         "悪用確認",
         "CVE-2026-120017"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-cc0e2a8aa2a0badfbc",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-      "title": "KEV登録: F5 BIG-IP / CVE-2026-41225",
-      "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary comma…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-41225"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "F5",
-        "product": "BIG-IP",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-41225"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-cda42ba07d32694f0f",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-      "title": "KEV登録: Apache Tomcat / CVE-2023-45648",
-      "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2023-45648"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Apache",
-        "product": "Tomcat",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2023-45648"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-d1d98cca492d2caae1",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-      "title": "KEV登録: Argo Project Argo CD / CVE-2024-37152",
-      "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the pass…",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2024-37152"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Argo Project",
-        "product": "Argo CD",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2024-37152"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-dc2817241c43ad6c79",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-      "title": "KEV登録: Fortinet FortiWeb / CVE-2026-142383",
-      "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2026-142383"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Fortinet",
-        "product": "FortiWeb",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2026-142383"
-      ],
-      "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
-      "score": 95
-    },
-    {
-      "id": "security-dcb86b2af9799a5093",
-      "category": "security",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-      "title": "KEV登録: Liferay Portal and DXP / CVE-2025-4388",
-      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "source": "CISA KEV",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "official_catalog",
-      "published": "2026-12-16T00:00:00Z",
-      "security": {
-        "cves": [
-          "CVE-2025-4388"
-        ],
-        "user_impact": "not_assessed",
-        "exploitation_status": "listed_in_kev",
-        "kev_added_date": "2026-12-16",
-        "vendor": "Liferay",
-        "product": "Portal and DXP",
-        "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in No…"
-      },
-      "tags": [
-        "KEV",
-        "悪用確認",
-        "CVE-2025-4388"
       ],
       "reason": "CISA KEVの悪用事例登録。利用製品への影響・対応は未確認。",
       "score": 95
@@ -1922,10 +1400,26 @@
       "url": "https://github.com/stablyai/orca",
       "title": "中小事業者向けの作業自動化サポート — orca",
       "summary": "繰り返し作業の時間を減らせるか、まず一業種・一業務で検証。外部サービスの利用規約、個人情報、保守費用を確認。",
-      "published": "2026-12-30T17:53:47Z",
+      "published": "2026-12-31T02:56:11Z",
       "source": "着想元: stablyai/orca",
       "tags": [
         "自動化",
+        "収益性未検証",
+        "OSS活用"
+      ],
+      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
+      "score": 93
+    },
+    {
+      "id": "money-05b853ba300b6a8978",
+      "category": "money",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "title": "ニッチ情報を届ける有料ダッシュボード — uptime-kuma",
+      "summary": "収集した情報を整理し、特定の職種に役立つレポートとして提供できるか調査。情報の再配布許諾に注意。",
+      "published": "2026-12-31T00:04:33Z",
+      "source": "着想元: louislam/uptime-kuma",
+      "tags": [
+        "情報サービス",
         "収益性未検証",
         "OSS活用"
       ],
@@ -1958,22 +1452,6 @@
       "source": "着想元: walidboulanouar/freefall",
       "tags": [
         "AIサービス",
-        "収益性未検証",
-        "OSS活用"
-      ],
-      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
-      "score": 93
-    },
-    {
-      "id": "money-05b853ba300b6a8978",
-      "category": "money",
-      "url": "https://github.com/louislam/uptime-kuma",
-      "title": "ニッチ情報を届ける有料ダッシュボード — uptime-kuma",
-      "summary": "収集した情報を整理し、特定の職種に役立つレポートとして提供できるか調査。情報の再配布許諾に注意。",
-      "published": "2026-12-30T16:11:38Z",
-      "source": "着想元: louislam/uptime-kuma",
-      "tags": [
-        "情報サービス",
         "収益性未検証",
         "OSS活用"
       ],
@@ -2107,6 +1585,57 @@
       ],
       "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
       "score": 93
+    },
+    {
+      "id": "social-14b6e0c5af3e65e46e",
+      "category": "social",
+      "title": "Ladybird is now available for Windows",
+      "summary": "Hacker News: 955ポイント、459件のコメント。投稿先で内容を確認。",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T16:50:14Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 92
+    },
+    {
+      "id": "social-28164b2aad8fdf2cef",
+      "category": "social",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "Hacker News: 772ポイント、169件のコメント。投稿先で内容を確認。",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T16:38:29Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 92
+    },
+    {
+      "id": "social-0c33e5b94be3f50ed8",
+      "category": "social",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "summary": "Hacker News: 420ポイント、133件のコメント。投稿先で内容を確認。",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T16:34:35Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 92
     },
     {
       "id": "social-c8c4d7fcfaf9b36ef7",
@@ -4387,38 +3916,21 @@
       "score": 92
     },
     {
-      "id": "social-e76a8dd793ac2ea527",
+      "id": "social-16a96d1370c9cc204e",
       "category": "social",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "Hacker News: 510ポイント、222件のコメント。投稿先で内容を確認。",
-      "url": "https://openintelligence.foundation/protect-open-models/",
+      "title": "A list of websites that are closed for the holidays",
+      "summary": "Hacker News: 374ポイント、228件のコメント。投稿先で内容を確認。",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "source": "Hacker News",
       "source_kind": "public_api",
       "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-16T00:36:57Z",
+      "published": "2026-12-30T10:37:45Z",
       "tags": [
         "海外IT",
         "コミュニティ"
       ],
       "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 92
-    },
-    {
-      "id": "social-2a0063895b87f7fcff",
-      "category": "social",
-      "title": "OpenPilot 1.0",
-      "summary": "Hacker News: 688ポイント、264件のコメント。投稿先で内容を確認。",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-15T19:14:36Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 92
+      "score": 91
     },
     {
       "id": "social-baca2b7d9f90a958ce",
@@ -4657,6 +4169,57 @@
       ],
       "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
       "score": 91
+    },
+    {
+      "id": "social-3f5565af2f0afc731e",
+      "category": "social",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "summary": "Hacker News: 331ポイント、171件のコメント。投稿先で内容を確認。",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T22:47:32Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 90
+    },
+    {
+      "id": "social-5caebb96f7eb1f6987",
+      "category": "social",
+      "title": "RSS is the modern web at a more sensible pace",
+      "summary": "Hacker News: 339ポイント、130件のコメント。投稿先で内容を確認。",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T20:12:23Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 90
+    },
+    {
+      "id": "social-dad85e551b97969351",
+      "category": "social",
+      "title": "Down the USB-C rabbit hole",
+      "summary": "Hacker News: 330ポイント、201件のコメント。投稿先で内容を確認。",
+      "url": "https://chuck.is/usb-c/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T17:21:28Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 90
     },
     {
       "id": "social-f58461bea72bd68c36",
@@ -5016,66 +4579,32 @@
       "score": 90
     },
     {
-      "id": "social-1331141b491dc77296",
-      "category": "social",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "summary": "Hacker News: 356ポイント、74件のコメント。投稿先で内容を確認。",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-16T00:26:59Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 90
-    },
-    {
-      "id": "social-aac0e6565cdfb04ab0",
-      "category": "social",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "summary": "Hacker News: 352ポイント、101件のコメント。投稿先で内容を確認。",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-15T20:48:44Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 90
-    },
-    {
-      "id": "github-15209dbc4583c650c1",
+      "id": "github-f171661d7227984eda",
       "category": "github",
-      "url": "https://github.com/Twigpine/openclaude",
-      "title": "Twigpine/openclaude",
-      "summary": "Open terminal for any LLM",
-      "published": "2026-12-30T03:51:11Z",
+      "url": "https://github.com/KettuAI/Kettu",
+      "title": "KettuAI/Kettu",
+      "summary": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+      "published": "2026-12-31T02:54:25Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
-      "source_url": "https://github.com/Twigpine/openclaude",
-      "stars": 34907,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
+      "source_url": "https://github.com/KettuAI/Kettu",
+      "stars": 3691,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
       "star_delta": null,
       "star_delta_since": null,
       "star_delta_per_day": null,
       "star_growth_percent_per_day": null,
-      "discovery_group": "established",
+      "discovery_group": "small",
       "language": "TypeScript",
-      "license": null,
+      "license": "AGPL-3.0",
       "tags": [
-        "ai",
-        "ai-agent",
-        "ai-tools",
-        "cli",
-        "coding"
+        "agent-client-protocol",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "claude-code"
       ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。 ライセンス未確認。利用条件の確認が必要。",
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
       "score": 89
     },
     {
@@ -5368,23 +4897,6 @@
       "score": 89
     },
     {
-      "id": "social-16a96d1370c9cc204e",
-      "category": "social",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "summary": "Hacker News: 283ポイント、175件のコメント。投稿先で内容を確認。",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-30T10:37:45Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 88
-    },
-    {
       "id": "social-845671c3f9d2d9f332",
       "category": "social",
       "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
@@ -5623,57 +5135,6 @@
       "score": 88
     },
     {
-      "id": "social-9c626afa46de07342f",
-      "category": "social",
-      "title": "Gemini Decision 2",
-      "summary": "Hacker News: 284ポイント、91件のコメント。投稿先で内容を確認。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-15T22:07:20Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 88
-    },
-    {
-      "id": "social-8e04437908413bf00a",
-      "category": "social",
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "summary": "Hacker News: 270ポイント、236件のコメント。投稿先で内容を確認。",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-15T18:02:09Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 88
-    },
-    {
-      "id": "social-14b6e0c5af3e65e46e",
-      "category": "social",
-      "title": "Ladybird is now available for Windows",
-      "summary": "Hacker News: 266ポイント、96件のコメント。投稿先で内容を確認。",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-30T16:50:14Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 87
-    },
-    {
       "id": "social-102a4389d96c081f07",
       "category": "social",
       "title": "Beating Neural Nets with Code",
@@ -5878,6 +5339,22 @@
       "score": 87
     },
     {
+      "id": "money-f171661d7227984eda",
+      "category": "money",
+      "url": "https://github.com/KettuAI/Kettu",
+      "title": "業務特化のAIミニツール — Kettu",
+      "summary": "特定の業種・作業に絞った小さなAIツールの受託開発・月額提供を検証。API従量課金と誤回答への対策が必要。",
+      "published": "2026-12-31T02:54:25Z",
+      "source": "着想元: KettuAI/Kettu",
+      "tags": [
+        "AIサービス",
+        "収益性未検証",
+        "OSS活用"
+      ],
+      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
+      "score": 86
+    },
+    {
       "id": "social-24d1962f3baeff16d1",
       "category": "social",
       "title": "'I'd like to speak to a human.' In California, that will soon be a right",
@@ -6042,22 +5519,6 @@
         "コミュニティ"
       ],
       "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 86
-    },
-    {
-      "id": "money-f171661d7227984eda",
-      "category": "money",
-      "url": "https://github.com/KettuAI/Kettu",
-      "title": "業務特化のAIミニツール — Kettu",
-      "summary": "特定の業種・作業に絞った小さなAIツールの受託開発・月額提供を検証。API従量課金と誤回答への対策が必要。",
-      "published": "2026-12-25T17:17:28Z",
-      "source": "着想元: KettuAI/Kettu",
-      "tags": [
-        "AIサービス",
-        "収益性未検証",
-        "OSS活用"
-      ],
-      "reason": "公開OSSから生成した仮説。顧客需要・競合・ライセンス・費用は未検証。",
       "score": 86
     },
     {
@@ -6291,23 +5752,6 @@
       "score": 86
     },
     {
-      "id": "social-65720a434934509b8c",
-      "category": "social",
-      "title": "Ask HN: Is Hacker News getting slower?",
-      "summary": "Hacker News: 228ポイント、123件のコメント。投稿先で内容を確認。",
-      "url": "https://news.ycombinator.com/item?id=50910683",
-      "source": "Hacker News",
-      "source_kind": "public_api",
-      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
-      "published": "2026-12-15T21:02:43Z",
-      "tags": [
-        "海外IT",
-        "コミュニティ"
-      ],
-      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
-      "score": 86
-    },
-    {
       "id": "money-7188fb2d0dbff9f6a1",
       "category": "money",
       "url": "https://github.com/tensorpass/aiconnect",
@@ -6509,6 +5953,23 @@
       ],
       "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
       "score": 85
+    },
+    {
+      "id": "social-542cfd84c15b0480e4",
+      "category": "social",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "summary": "Hacker News: 182ポイント、52件のコメント。投稿先で内容を確認。",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T13:37:33Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 84
     },
     {
       "id": "money-657b1e606534839e8e",
@@ -6795,6 +6256,23 @@
       "score": 84
     },
     {
+      "id": "social-c7df548aaf920869b1",
+      "category": "social",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "summary": "Hacker News: 172ポイント、81件のコメント。投稿先で内容を確認。",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T16:38:42Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 83
+    },
+    {
       "id": "social-28f059de92a4947484",
       "category": "social",
       "title": "A fast, formally verified, and trustworthy Wasm compiler",
@@ -6845,6 +6323,23 @@
       "score": 83
     },
     {
+      "id": "social-b345ae8afff4c4ef95",
+      "category": "social",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "summary": "Hacker News: 170ポイント、56件のコメント。投稿先で内容を確認。",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-27T17:39:29Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 83
+    },
+    {
       "id": "social-347add1c54ca3942d8",
       "category": "social",
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
@@ -6862,62 +6357,373 @@
       "score": 83
     },
     {
-      "id": "github-7ad616f76a845eeb93",
-      "category": "github",
-      "url": "https://github.com/brunnojob/reporelief",
-      "title": "brunnojob/reporelief",
-      "summary": "Turn repository maintenance into an actionable plan. Local-first CLI + browser workbench for docs, testing gaps, change impact and CI readiness. Zero dependencies.",
-      "published": "2026-12-30T17:52:57Z",
-      "source": "GitHub Search API",
-      "source_kind": "github_api",
-      "source_url": "https://github.com/brunnojob/reporelief",
-      "stars": 496,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
-      "star_delta": null,
-      "star_delta_since": null,
-      "star_delta_per_day": null,
-      "star_growth_percent_per_day": null,
-      "discovery_group": "small",
-      "language": "JavaScript",
-      "license": "MIT",
+      "id": "social-d8445d4493de016076",
+      "category": "social",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "summary": "Hacker News: 160ポイント、55件のコメント。投稿先で内容を確認。",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T22:10:02Z",
       "tags": [
-        "automation",
-        "code-review",
-        "developer-tools",
-        "documentation",
-        "github-actions"
+        "海外IT",
+        "コミュニティ"
       ],
-      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 82
+    },
+    {
+      "id": "social-6bd636d2e3b0aa329b",
+      "category": "social",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "summary": "Hacker News: 149ポイント、88件のコメント。投稿先で内容を確認。",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T21:55:29Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 82
+    },
+    {
+      "id": "social-22deb240acba595a96",
+      "category": "social",
+      "title": "Terminal Graphics Kit",
+      "summary": "Hacker News: 122ポイント、61件のコメント。投稿先で内容を確認。",
+      "url": "https://www.tgk.dev/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T19:51:05Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 80
+    },
+    {
+      "id": "social-57a598dafedce850a5",
+      "category": "social",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "summary": "Hacker News: 109ポイント、32件のコメント。投稿先で内容を確認。",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T22:09:49Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
       "score": 79
     },
     {
-      "id": "github-6a57c36b933e1081fc",
+      "id": "social-2cf167d943c9f66688",
+      "category": "social",
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "summary": "Hacker News: 106ポイント、32件のコメント。投稿先で内容を確認。",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T22:34:47Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 78
+    },
+    {
+      "id": "social-ce969faaa20834e211",
+      "category": "social",
+      "title": "Who gets the moon's radio spectrum?",
+      "summary": "Hacker News: 78ポイント、53件のコメント。投稿先で内容を確認。",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T15:06:49Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 75
+    },
+    {
+      "id": "social-85ab2ab11742b524af",
+      "category": "social",
+      "title": "The stubborn genius of Theodore Major",
+      "summary": "Hacker News: 78ポイント、13件のコメント。投稿先で内容を確認。",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-28T18:11:00Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 75
+    },
+    {
+      "id": "social-41623f2ea231444b24",
+      "category": "social",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary": "Hacker News: 71ポイント、13件のコメント。投稿先で内容を確認。",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-31T01:14:32Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 74
+    },
+    {
+      "id": "social-fed681480ca0e56fdb",
+      "category": "social",
+      "title": "Oooops they did it again [video]",
+      "summary": "Hacker News: 67ポイント、25件のコメント。投稿先で内容を確認。",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T00:04:58Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 74
+    },
+    {
+      "title": "GROWIにおける権限チェックの欠如の脆弱性",
+      "summary": "株式会社GROWIが提供するGROWIには、権限チェックの欠如の脆弱性が存在します。",
+      "url": "https://jvn.jp/vu/JVNVU91629745/",
+      "published": "2026-12-28T03:15:00Z",
+      "id": "security-df35446de19a357786",
+      "category": "security",
+      "source": "JVN",
+      "tags": [
+        "国内",
+        "脆弱性"
+      ],
+      "reason": "注意喚起・修正情報を確認し、利用サービスへの影響を判断。",
+      "score": 74,
+      "source_url": "https://jvn.jp/rss/jvn.rdf",
+      "source_kind": "official_feed",
+      "security": {
+        "cves": [],
+        "user_impact": "not_assessed",
+        "exploitation_status": "not_assessed"
+      }
+    },
+    {
+      "title": "Tera Termおよび同梱のプラグインにおける複数の脆弱性",
+      "summary": "TeraTerm Projectが提供するTera Termおよび同梱のTTSSH2プラグイン、TTProxyプラグインには、複数の脆弱性が存在します。",
+      "url": "https://jvn.jp/jp/JVN95360045/",
+      "published": "2026-12-28T02:45:00Z",
+      "id": "security-9628a82adb1d49161f",
+      "category": "security",
+      "source": "JVN",
+      "tags": [
+        "国内",
+        "脆弱性"
+      ],
+      "reason": "注意喚起・修正情報を確認し、利用サービスへの影響を判断。",
+      "score": 74,
+      "source_url": "https://jvn.jp/rss/jvn.rdf",
+      "source_kind": "official_feed",
+      "security": {
+        "cves": [],
+        "user_impact": "not_assessed",
+        "exploitation_status": "not_assessed"
+      }
+    },
+    {
+      "id": "social-ca309eaf5bf30e9384",
+      "category": "social",
+      "title": "How to install Anubis on SteamOS",
+      "summary": "Hacker News: 63ポイント、25件のコメント。投稿先で内容を確認。",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T23:00:52Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 73
+    },
+    {
+      "id": "social-304663f90218babfab",
+      "category": "social",
+      "title": "Why I love Julia",
+      "summary": "Hacker News: 65ポイント、23件のコメント。投稿先で内容を確認。",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T09:22:20Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 73
+    },
+    {
+      "id": "social-1e8826e9687e4fca1b",
+      "category": "social",
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "summary": "Hacker News: 59ポイント、6件のコメント。投稿先で内容を確認。",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-28T22:04:32Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 72
+    },
+    {
+      "id": "github-1ff03530355e5ed23a",
       "category": "github",
-      "url": "https://github.com/vaportown/vapor",
-      "title": "vaportown/vapor",
-      "summary": "Run Claude Code, Codex, Antigravity, and OpenCode in Rex on macOS or Linux. Vapor lets you answer agents and track usage limits from one terminal screen.",
-      "published": "2026-12-30T17:50:05Z",
+      "url": "https://github.com/s840207702/feijian",
+      "title": "s840207702/feijian",
+      "summary": "Local video tools for macOS and Windows. Trim pauses, sync cameras, generate subtitles and check exports from the desktop app or through the built-in MCP server for Codex and other AI assistants.",
+      "published": "2026-12-31T02:55:42Z",
       "source": "GitHub Search API",
       "source_kind": "github_api",
-      "source_url": "https://github.com/vaportown/vapor",
-      "stars": 31,
-      "stars_observed_at": "2026-12-30T17:53:49.254842Z",
+      "source_url": "https://github.com/s840207702/feijian",
+      "stars": 117,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
       "star_delta": null,
       "star_delta_since": null,
       "star_delta_per_day": null,
       "star_growth_percent_per_day": null,
       "discovery_group": "small",
-      "language": "Rust",
+      "language": "Dart",
       "license": "MIT",
       "tags": [
-        "agent-skills",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "claude-skills"
+        "audio-processing",
+        "codex",
+        "ffmpeg",
+        "flutter",
+        "local-first"
       ],
       "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
-      "score": 56
+      "score": 71
+    },
+    {
+      "id": "github-72dd1c88b89301ee8d",
+      "category": "github",
+      "url": "https://github.com/galfrevn/typ0",
+      "title": "galfrevn/typ0",
+      "summary": "Built to be #1. The fastest, lightest terminal coding agent. Runs anywhere.",
+      "published": "2026-12-31T02:53:20Z",
+      "source": "GitHub Search API",
+      "source_kind": "github_api",
+      "source_url": "https://github.com/galfrevn/typ0",
+      "stars": 72,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": null,
+      "star_delta_since": null,
+      "star_delta_per_day": null,
+      "star_growth_percent_per_day": null,
+      "discovery_group": "small",
+      "language": "C",
+      "license": "Apache-2.0",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "blood",
+        "cli",
+        "coding-agent"
+      ],
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "score": 71
+    },
+    {
+      "id": "social-0caec2b1b6f6506cc4",
+      "category": "social",
+      "title": "Safety recall: Oru woodstove temperature monitors",
+      "summary": "Hacker News: 49ポイント、20件のコメント。投稿先で内容を確認。",
+      "url": "https://www.getoru.com/recall#refund",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T18:06:46Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 71
+    },
+    {
+      "id": "social-3668609253f1e962e3",
+      "category": "social",
+      "title": "Running Windows NT on a PlayStation 2",
+      "summary": "Hacker News: 47ポイント、26件のコメント。投稿先で内容を確認。",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "source": "Hacker News",
+      "source_kind": "public_api",
+      "source_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25",
+      "published": "2026-12-30T22:37:27Z",
+      "tags": [
+        "海外IT",
+        "コミュニティ"
+      ],
+      "reason": "技術コミュニティでの注目度を示す参考値。Xの話題とは別です。",
+      "score": 70
+    },
+    {
+      "id": "github-81a1c28389e5cfd048",
+      "category": "github",
+      "url": "https://github.com/yanstd888/bloodwall",
+      "title": "yanstd888/bloodwall",
+      "summary": "The firewall between your coding agent and the model. Secret redaction, credential guard, MCP scan, cost guard — one local Blood binary, no telemetry.",
+      "published": "2026-12-31T02:56:09Z",
+      "source": "GitHub Search API",
+      "source_kind": "github_api",
+      "source_url": "https://github.com/yanstd888/bloodwall",
+      "stars": 55,
+      "stars_observed_at": "2026-12-31T02:56:13.615239Z",
+      "star_delta": null,
+      "star_delta_since": null,
+      "star_delta_per_day": null,
+      "star_growth_percent_per_day": null,
+      "discovery_group": "small",
+      "language": "Python",
+      "license": "MIT",
+      "tags": [
+        "agent-security",
+        "blood",
+        "claude-code",
+        "mcp",
+        "token-optimization"
+      ],
+      "reason": "公開topicsから、自動化やAI連携への応用を検討する候補（用途は未検証）。",
+      "score": 68
     }
   ],
   "errors": [],
@@ -6927,48 +6733,48 @@
     {
       "id": "github-new",
       "name": "GitHub 新規・小規模",
-      "url": "https://api.github.com/search/repositories?q=created%3A%3E2026-10-11+stars%3A30..9999+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=updated&order=desc&per_page=25",
+      "url": "https://api.github.com/search/repositories?q=created%3A%3E2026-10-12+stars%3A30..9999+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=updated&order=desc&per_page=25",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
     {
       "id": "github-ai-agent",
       "name": "GitHub AIエージェント",
-      "url": "https://api.github.com/search/repositories?q=topic%3Aai-agent+pushed%3A%3E2026-12-05+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
+      "url": "https://api.github.com/search/repositories?q=topic%3Aai-agent+pushed%3A%3E2026-12-06+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
     {
       "id": "github-automation",
       "name": "GitHub 自動化",
-      "url": "https://api.github.com/search/repositories?q=topic%3Aautomation+pushed%3A%3E2026-12-05+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
+      "url": "https://api.github.com/search/repositories?q=topic%3Aautomation+pushed%3A%3E2026-12-06+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
     {
       "id": "github-self-hosted",
       "name": "GitHub セルフホスト",
-      "url": "https://api.github.com/search/repositories?q=topic%3Aself-hosted+pushed%3A%3E2026-12-05+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
+      "url": "https://api.github.com/search/repositories?q=topic%3Aself-hosted+pushed%3A%3E2026-12-06+stars%3A%3E%3D30+fork%3Afalse+archived%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=25",
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6979,8 +6785,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -6991,8 +6797,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7003,8 +6809,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7013,10 +6819,10 @@
       "name": "関東発ドライブ",
       "url": "https://news.google.com/rss/search?q=%E9%96%A2%E6%9D%B1+%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96+%E6%97%A5%E5%B8%B0%E3%82%8A+%E8%A6%B3%E5%85%89+OR+%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "count": 13,
+      "count": 16,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7027,8 +6833,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7039,8 +6845,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7051,8 +6857,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7063,8 +6869,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7075,8 +6881,8 @@
       "status": "ok",
       "count": 20,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7087,8 +6893,8 @@
       "status": "ok",
       "count": 22,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7099,8 +6905,8 @@
       "status": "ok",
       "count": 7,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7111,8 +6917,8 @@
       "status": "ok",
       "count": 9,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7123,8 +6929,8 @@
       "status": "ok",
       "count": 38,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     },
@@ -7135,8 +6941,8 @@
       "status": "ok",
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-30T17:53:49.254842Z",
-      "last_success_at": "2026-12-30T17:53:49.254842Z",
+      "checked_at": "2026-12-31T02:56:13.615239Z",
+      "last_success_at": "2026-12-31T02:56:13.615239Z",
       "consecutive_failures": 0,
       "history_available": true
     }
